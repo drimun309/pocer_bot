@@ -1,0 +1,158 @@
+{
+  "schema": "v5-range-ev-private-lab-release",
+  "files": {
+    "handsV4": "models/v4-ranges-independent-hands.json",
+    "handsV5": "models/v5-guard-independent-hands.json",
+    "matchesV4": "models/v4-ranges-independent-matches.json",
+    "matchesV5": "models/v5-guard-independent-matches.json",
+    "extendedMatch": "models/v5-guard-extended-match.json"
+  },
+  "handComparisons": {
+    "monteCarlo": {
+      "v4BbPer100": 33.8375,
+      "v5BbPer100": 55.637499999999996,
+      "delta": {
+        "clusters": 2000,
+        "mean": 21.8,
+        "se": 5.425942353657261,
+        "approximate95CI": [
+          11.16515298683177,
+          32.43484701316823
+        ]
+      },
+      "maxDecisionMs": 32.33879999999999
+    },
+    "pressure": {
+      "v4BbPer100": 29.33849999999998,
+      "v5BbPer100": 45.87100000000002,
+      "delta": {
+        "clusters": 2000,
+        "mean": 16.532500000000006,
+        "se": 7.164094366765575,
+        "approximate95CI": [
+          2.4908750411394784,
+          30.574124958860533
+        ]
+      },
+      "maxDecisionMs": 19.825700000001234
+    },
+    "rock": {
+      "v4BbPer100": 20.613500000000002,
+      "v5BbPer100": 29.597499999999993,
+      "delta": {
+        "clusters": 2000,
+        "mean": 8.983999999999998,
+        "se": 2.2074731801134444,
+        "approximate95CI": [
+          4.657352566977648,
+          13.31064743302235
+        ]
+      },
+      "maxDecisionMs": 30.377699999997276
+    }
+  },
+  "matchComparisons": {
+    "monteCarlo": {
+      "v4": {
+        "wins": 51,
+        "losses": 49,
+        "censored": 0
+      },
+      "v5": {
+        "wins": 72,
+        "losses": 28,
+        "censored": 0
+      },
+      "deltaPercentagePoints": {
+        "clusters": 50,
+        "mean": 21,
+        "se": 4.537822906933881,
+        "approximate95CI": [
+          12.105867102409592,
+          29.89413289759041
+        ]
+      }
+    },
+    "pressure": {
+      "v4": {
+        "wins": 56,
+        "losses": 44,
+        "censored": 0
+      },
+      "v5": {
+        "wins": 63,
+        "losses": 37,
+        "censored": 0
+      },
+      "deltaPercentagePoints": {
+        "clusters": 50,
+        "mean": 7.000000000000001,
+        "se": 2.860712056357254,
+        "approximate95CI": [
+          1.3930043695397833,
+          12.606995630460219
+        ]
+      }
+    },
+    "rock": {
+      "v4": {
+        "wins": 76,
+        "losses": 24,
+        "censored": 0
+      },
+      "v5": {
+        "wins": 84,
+        "losses": 16,
+        "censored": 0
+      },
+      "deltaPercentagePoints": {
+        "clusters": 50,
+        "mean": 8,
+        "se": 2.9829447168315855,
+        "approximate95CI": [
+          2.153428355010093,
+          13.846571644989908
+        ]
+      }
+    }
+  },
+  "extendedMatch": {
+    "pair": 12,
+    "ownSeat": 1,
+    "hands": 1078,
+    "originalPrefixVerified": true
+  },
+  "balancedHandImprovementBbPer100": {
+    "mean": 15.772166666666669,
+    "approximate95CI": [
+      9.726166331381027,
+      21.81816700195231
+    ]
+  },
+  "balancedMatchImprovementPercentagePoints": {
+    "mean": 12,
+    "approximate95CI": [
+      7.989923802331046,
+      16.010076197668955
+    ]
+  },
+  "testCounts": {
+    "node": 24
+  },
+  "rangeEvSourceSha256": "c5ae898a2a26f8c9a2e8d3f3f00706ab17df31417a1c05129a8870305dec14ca",
+  "policy": {
+    "base": "full-game-v4 with HU preflop range book",
+    "samples": 128,
+    "strengthSamples": 16,
+    "scope": "guard",
+    "marginStandardErrors": 1.5
+  },
+  "private_lab_trial_ready": true,
+  "gto_certified": false,
+  "trainedNewNeuralNetwork": false,
+  "limitations": [
+    "One-step continuation EV and heuristic opponent-family likelihoods are approximations, not equilibrium solving.",
+    "Unknown live opponent grok is not one of the validation bots; improvement against grok is not yet measured.",
+    "25-BB Pressure remains an unresolved weakness; full depth-specific preflop/postflop solving is still required."
+  ]
+}

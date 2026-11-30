@@ -1,0 +1,63 @@
+{
+  "schema": "duplicate-poker-benchmark-v4",
+  "seed": "v4-development-20261110",
+  "hands": 60000,
+  "method": "Fixed-stack paired duplicate deals with seat reversal. Every policy sees only its own observation. Development benchmark, not a Nash certificate.",
+  "results": {
+    "monteCarlo": {
+      "hands": 20000,
+      "bbPer100": 10.8625,
+      "approximate95CI": [
+        -1.290897090404746,
+        23.01589709040475
+      ],
+      "depthBbPer100": {
+        "25": 0.8473305338932214,
+        "50": 12.338733873387339,
+        "100": 19.404440444044404
+      },
+      "coverage": {
+        "answered": 66534,
+        "fallbacks": 37
+      },
+      "maxDecisionMs": 1.7834000000000287
+    },
+    "pressure": {
+      "hands": 20000,
+      "bbPer100": 7.573099999999943,
+      "approximate95CI": [
+        -11.6874150386876,
+        26.833615038687487
+      ],
+      "depthBbPer100": {
+        "25": -58.321985602879224,
+        "50": -14.410441044104386,
+        "100": 95.47149714971518
+      },
+      "coverage": {
+        "answered": 61699,
+        "fallbacks": 49
+      },
+      "maxDecisionMs": 1.1663000000007742
+    },
+    "rock": {
+      "hands": 20000,
+      "bbPer100": 42.64280000000011,
+      "approximate95CI": [
+        34.847767665677814,
+        50.4378323343224
+      ],
+      "depthBbPer100": {
+        "25": 26.74115176964607,
+        "50": 43.25472547254723,
+        "100": 57.93729372937292
+      },
+      "coverage": {
+        "answered": 27479,
+        "fallbacks": 36
+      },
+      "maxDecisionMs": 1.374100000000908
+    }
+  },
+  "elapsedSeconds": 39.2568937
+}

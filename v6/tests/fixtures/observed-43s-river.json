@@ -1,0 +1,142 @@
+{
+  "hand": 11,
+  "button": 0,
+  "street": "river",
+  "actor": 0,
+  "board": [
+    "Qh",
+    "Tc",
+    "7h",
+    "Ks",
+    "8s"
+  ],
+  "pot": 3917,
+  "bigBlind": 100,
+  "hero": {
+    "seat": 0,
+    "stack": 8726,
+    "contribution": 0,
+    "total": 1152,
+    "cards": [
+      "4h",
+      "3h"
+    ],
+    "lastAction": {
+      "kind": "call",
+      "amount": 672
+    }
+  },
+  "opponent": {
+    "seat": 1,
+    "stack": 7357,
+    "contribution": 1613,
+    "total": 2765
+  },
+  "legal": {
+    "fold": true,
+    "check": false,
+    "call": 1613,
+    "raiseTo": {
+      "min": 3226,
+      "max": 8726
+    }
+  },
+  "history": [
+    {
+      "index": 0,
+      "street": "preflop",
+      "kind": "blind",
+      "seat": 0,
+      "amount": 50,
+      "pot": 50
+    },
+    {
+      "index": 1,
+      "street": "preflop",
+      "kind": "blind",
+      "seat": 1,
+      "amount": 100,
+      "pot": 150
+    },
+    {
+      "index": 2,
+      "street": "preflop",
+      "kind": "raise",
+      "seat": 0,
+      "amount": 200,
+      "pot": 300
+    },
+    {
+      "index": 3,
+      "street": "preflop",
+      "kind": "call",
+      "seat": 1,
+      "amount": 100,
+      "pot": 400
+    },
+    {
+      "index": 4,
+      "street": "flop",
+      "kind": "street",
+      "seat": null,
+      "amount": null,
+      "pot": 400
+    },
+    {
+      "index": 5,
+      "street": "flop",
+      "kind": "raise",
+      "seat": 1,
+      "amount": 280,
+      "pot": 680
+    },
+    {
+      "index": 6,
+      "street": "flop",
+      "kind": "call",
+      "seat": 0,
+      "amount": 280,
+      "pot": 960
+    },
+    {
+      "index": 7,
+      "street": "turn",
+      "kind": "street",
+      "seat": null,
+      "amount": null,
+      "pot": 960
+    },
+    {
+      "index": 8,
+      "street": "turn",
+      "kind": "raise",
+      "seat": 1,
+      "amount": 672,
+      "pot": 1632
+    },
+    {
+      "index": 9,
+      "street": "turn",
+      "kind": "call",
+      "seat": 0,
+      "amount": 672,
+      "pot": 2304
+    },
+    {
+      "index": 10,
+      "street": "river",
+      "kind": "street",
+      "seat": null,
+      "amount": null,
+      "pot": 2304
+    },
+    {
+      "index": 11,
+      "street": "river",
+      "kind": "raise",
+      "seat": 1,
+      "amount": 1613,
+      "pot": 3917
+    }
+  ]
+}

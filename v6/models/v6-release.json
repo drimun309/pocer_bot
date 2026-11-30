@@ -1,0 +1,251 @@
+{
+  "schema": "v6-research-release",
+  "frozen_v5": "C:\\Users\\drimu\\OneDrive\\Desktop\\poker_bot\\versions\\v5-frozen-20261108",
+  "checkpoint": "models/deepcfr-v6/hunl-balanced-all/policy.pt",
+  "preservation": {
+    "archive_hashes_match": true,
+    "playing_v5_source_unchanged": true,
+    "v5_pid": 20704,
+    "v5_connected": true,
+    "v5_model": "range-ev-v5"
+  },
+  "toy_games": {
+    "kuhn_exploitability": 0.024466251723701427,
+    "leduc_exploitability": 0.2927498295515602,
+    "correctness_gate_passed": true
+  },
+  "engine_parity": {
+    "schema": "v6-room-engine-parity",
+    "hands": 2000,
+    "transitions": 7398,
+    "showdowns": 1182,
+    "refunds": 1480,
+    "buttons": [
+      0,
+      1
+    ],
+    "all_states_identical": true
+  },
+  "evaluator_parity": {
+    "schema": "v6-evaluator-parity",
+    "cases": 30004,
+    "cardCounts": [
+      5,
+      6,
+      7
+    ],
+    "all_scores_identical": true
+  },
+  "checks": {
+    "schema": "v6-actual-checks",
+    "checkpoint": "models/deepcfr-v6/hunl-balanced-all/policy.pt",
+    "python_tests": 10,
+    "python_passed": true,
+    "node_tests": 4,
+    "node_passed": true,
+    "all_passed": true
+  },
+  "training": {
+    "initial20_40": {
+      "schema": "deep-cfr-v6-average-policy",
+      "game": "hunl",
+      "args": {
+        "game": "hunl",
+        "iterations": 100,
+        "traversals": 32,
+        "advantage_steps": 200,
+        "policy_steps": 3000,
+        "capacity": 8192,
+        "width": 64,
+        "depths": [
+          20,
+          40
+        ],
+        "seed": 20261108,
+        "name": "hunl-20-40",
+        "resume": null
+      },
+      "iteration": 100,
+      "policy_loss": 0.19461888074874878,
+      "elapsed_seconds": 762.2790602999994,
+      "checkpoint_sha256": "1906ebdbb5d8629e9fd1a8e4f645e1997548eeaf0737ad281d97962f238441c9",
+      "average_strategy_rows": 8192,
+      "advantage_rows": [
+        8192,
+        8192
+      ],
+      "full_nlhe_gto_certified": false,
+      "evaluation": "Poker strength must be measured on independent engine matches before any deployment."
+    },
+    "expanded": {
+      "schema": "deep-cfr-v6-average-policy",
+      "game": "hunl",
+      "args": {
+        "game": "hunl",
+        "iterations": 50,
+        "traversals": 32,
+        "advantage_steps": 200,
+        "policy_steps": 5000,
+        "capacity": 8192,
+        "width": 64,
+        "depths": [
+          10,
+          20,
+          40,
+          60,
+          100
+        ],
+        "seed": 20261108,
+        "name": "hunl-all-depths",
+        "resume": "models/deepcfr-v6/hunl-20-40/resume.pt"
+      },
+      "iteration": 150,
+      "policy_loss": 0.16945931315422058,
+      "elapsed_seconds": 414.9204897999989,
+      "checkpoint_sha256": "42e33edcc84963f1aa1dbc855e2005d93366224c404aaef1f1c3c83e47db9eb6",
+      "average_strategy_rows": 8192,
+      "advantage_rows": [
+        8192,
+        8192
+      ],
+      "full_nlhe_gto_certified": false,
+      "evaluation": "Poker strength must be measured on independent engine matches before any deployment."
+    },
+    "candidate": {
+      "schema": "deep-cfr-v6-average-policy",
+      "game": "hunl",
+      "args": {
+        "game": "hunl",
+        "iterations": 100,
+        "traversals": 32,
+        "advantage_steps": 200,
+        "policy_steps": 5000,
+        "capacity": 50000,
+        "width": 64,
+        "depths": [
+          10,
+          20,
+          40,
+          60,
+          100
+        ],
+        "seed": 20261108,
+        "name": "hunl-balanced-all",
+        "resume": null,
+        "history_limit": 64,
+        "balanced_replay": true
+      },
+      "iteration": 100,
+      "policy_loss": 0.9230198264122009,
+      "elapsed_seconds": 763.8701121000013,
+      "checkpoint_sha256": "e69be1014057dbca6c9287f71f208f25a49398b1a10af473aa1f0132e1267c8e",
+      "average_strategy_rows": 50000,
+      "advantage_rows": [
+        50000,
+        43120
+      ],
+      "full_nlhe_gto_certified": false,
+      "evaluation": "Poker strength must be measured on independent engine matches before any deployment."
+    }
+  },
+  "comparison_file": "models/v6-independent-balanced.json",
+  "comparison_valid": true,
+  "fixed_improvements_bb_per100": {
+    "v5": {
+      "clusters": 500,
+      "mean": -7.05,
+      "approximate95CI": [
+        -71.82548041874252,
+        57.72548041874252
+      ]
+    },
+    "monteCarlo": {
+      "clusters": 500,
+      "mean": -124.95,
+      "approximate95CI": [
+        -208.31166749776543,
+        -41.588332502234564
+      ]
+    },
+    "pressure": {
+      "clusters": 500,
+      "mean": 44.04,
+      "approximate95CI": [
+        -83.22510416286661,
+        171.3051041628666
+      ]
+    },
+    "rock": {
+      "clusters": 500,
+      "mean": -41.848,
+      "approximate95CI": [
+        -100.31715441412126,
+        16.621154414121264
+      ]
+    }
+  },
+  "elimination_matches": {
+    "v5": {
+      "v5": {
+        "wins": 8,
+        "losses": 12,
+        "censored": 0
+      },
+      "v6": {
+        "wins": 7,
+        "losses": 13,
+        "censored": 0
+      }
+    },
+    "monteCarlo": {
+      "v5": {
+        "wins": 16,
+        "losses": 4,
+        "censored": 0
+      },
+      "v6": {
+        "wins": 8,
+        "losses": 12,
+        "censored": 0
+      }
+    },
+    "pressure": {
+      "v5": {
+        "wins": 10,
+        "losses": 10,
+        "censored": 0
+      },
+      "v6": {
+        "wins": 9,
+        "losses": 11,
+        "censored": 0
+      }
+    },
+    "rock": {
+      "v5": {
+        "wins": 19,
+        "losses": 1,
+        "censored": 0
+      },
+      "v6": {
+        "wins": 8,
+        "losses": 12,
+        "censored": 0
+      }
+    }
+  },
+  "strength_gate_passed": false,
+  "private_lab_trial_ready": false,
+  "live_deployment_performed": false,
+  "full_nlhe_gto_certified": false,
+  "source_sha256": {
+    "room_game.py": "9ed83b78dd5eeb999a7b8ffbfd4f1efb9ebe51c681a9608a636e69e5783067b9",
+    "deep_cfr_v6.py": "a1c53ccbe2d289a5c3ffc0f0a2b7b2aeb79dc2c572d32444e1f634d11a479017",
+    "street_replay.py": "bf6810dfd1848df18f9f02ab8237c121a7acd49caa79f2738eba7bb9ac1fbe67",
+    "train_v6.py": "696f0e7960ec6b73cc1653c52b429ad1a52718a526ce41121153c7f6708627d0",
+    "v6-player.mjs": "7b4621e9cbfb36b54d3984858b1ed690811a8865a2477751d84b0fb8dfa171ce",
+    "range-ev-policy.mjs": "6a03246c942e8e9dee5c926a00f6aabcd9ce9a350ced299237e3f92dddcbe453",
+    "tools/serve-v6.py": "3b674a1ec9a14ad7f2ef24cdd69d42151cac4d734f923488a9a47a1698165402",
+    "live-bot.mjs": "a38861245ad563958eed193a5191f39fea5c5bf5a90f6391e70a7e04902fb319"
+  }
+}

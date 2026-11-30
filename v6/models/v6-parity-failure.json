@@ -1,0 +1,112 @@
+{
+  "trial": 8,
+  "deck": [
+    "Ac",
+    "Ad",
+    "4s",
+    "7h",
+    "4c",
+    "8c",
+    "8s",
+    "Kc",
+    "8d",
+    "3d",
+    "Td",
+    "Jc",
+    "Kd",
+    "Qc",
+    "Ts",
+    "6c",
+    "Jd",
+    "7d",
+    "2d",
+    "Jh",
+    "3h",
+    "2c",
+    "Qh",
+    "9h",
+    "2s",
+    "Ah",
+    "6h",
+    "3s",
+    "As",
+    "8h",
+    "Kh",
+    "Qd",
+    "5d",
+    "2h",
+    "3c",
+    "6d",
+    "Js",
+    "7c",
+    "Th",
+    "9s",
+    "9c",
+    "4h",
+    "5c",
+    "6s",
+    "7s",
+    "4d",
+    "Ks",
+    "Tc",
+    "Qs",
+    "5h",
+    "5s",
+    "9d"
+  ],
+  "stacks": [
+    150,
+    75
+  ],
+  "button": 0,
+  "actions": [
+    {
+      "seat": 0,
+      "action": {
+        "kind": "call"
+      }
+    },
+    {
+      "seat": null,
+      "action": {
+        "kind": "runout"
+      }
+    },
+    {
+      "seat": null,
+      "action": {
+        "kind": "runout"
+      }
+    },
+    {
+      "seat": null,
+      "action": {
+        "kind": "runout"
+      }
+    },
+    {
+      "seat": null,
+      "action": {
+        "kind": "runout"
+      }
+    }
+  ],
+  "expected": [
+    "e81d159e289a1335a921f32b25416d2b245d33a5ed2acda6b7d8335392eb279b",
+    "5569b42dfeff04522c52d59444d7a5b270b880bbe9f97a8ea190c228d6b7dd26",
+    "a52e5d91e6be98bf1509562e42b95d67509a86f7efd13f6046238cf592d02b68",
+    "4ffa49ac2e2ffd92b8a7b9aaa809f03263bba3c95ae52c52e4459cdbbabf0794",
+    "ceb23d8c4910f3c90ebfc46855a315cfa6bddddee00be548f5cd41932a2f673a",
+    "eaff8196dafd39a81f3f7ac01a32ecf6bdac74d808cc5f6c8a23cab94a54a9c9"
+  ],
+  "actual": {
+    "hashes": [
+      "e81d159e289a1335a921f32b25416d2b245d33a5ed2acda6b7d8335392eb279b",
+      "5569b42dfeff04522c52d59444d7a5b270b880bbe9f97a8ea190c228d6b7dd26",
+      "a52e5d91e6be98bf1509562e42b95d67509a86f7efd13f6046238cf592d02b68",
+      "4ffa49ac2e2ffd92b8a7b9aaa809f03263bba3c95ae52c52e4459cdbbabf0794",
+      "ceb23d8c4910f3c90ebfc46855a315cfa6bddddee00be548f5cd41932a2f673a",
+      "8bd973457f6ffc1a6184a3d0ea1fddda6c810674014d26a94b970595188eed9b"
+    ]
+  }
+}

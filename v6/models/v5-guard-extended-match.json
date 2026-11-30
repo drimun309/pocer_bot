@@ -1,0 +1,64 @@
+{
+  "schema": "hu-elimination-benchmark-v5",
+  "policy": "v5-ev",
+  "matches": 300,
+  "seed": "v5-guard-independent-matches-20261107",
+  "maxHands": 10000,
+  "method": "Paired matches with seat reversal; stacks carry between hands; deterministic per-hand duplicate decks. Unfinished matches are censored, never counted as wins.",
+  "results": {
+    "rock": {
+      "wins": 1,
+      "losses": 0,
+      "censored": 0,
+      "totalHands": 1078,
+      "modes": {
+        "hu-preflop-ranges-v1": 675,
+        "full-blueprint-teacher": 698,
+        "blueprint-student-v4": 78,
+        "range-ev-v5": 23,
+        "shortstack-cfr-v4": 16,
+        "monte-carlo-fallback": 3
+      },
+      "depths": {
+        "80+": 357,
+        "50-80": 856,
+        "25-50": 254,
+        "10-25": 17,
+        "0-10": 9
+      },
+      "outcomes": [
+        {
+          "pair": 12,
+          "ownSeat": 1,
+          "hands": 1078,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ],
+          "checkpoint1000": {
+            "stacks": [
+              15675,
+              4325
+            ],
+            "modes": {
+              "hu-preflop-ranges-v1": 629,
+              "full-blueprint-teacher": 646,
+              "blueprint-student-v4": 72,
+              "range-ev-v5": 18,
+              "shortstack-cfr-v4": 11,
+              "monte-carlo-fallback": 3
+            },
+            "depths": {
+              "80+": 338,
+              "50-80": 833,
+              "25-50": 191,
+              "10-25": 17
+            }
+          }
+        }
+      ]
+    }
+  },
+  "elapsedSeconds": 5.7836574
+}

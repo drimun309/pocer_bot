@@ -1,0 +1,10 @@
+{
+  "schema": "hu-preflop-blueprint-v1",
+  "repository": "https://github.com/hellomate2/gto-poker-overlay",
+  "source_commit": "e4b8791dc1bbbfcf4c92fff79a83821ee0194fc3",
+  "policy_sha256": "dd902f61962ab68902e6d72f3d9936e3361709a242c896480d4a73f4c2e8326c",
+  "room_commit": "1189a3f58af5efa97df68463ad0839231cc88a08",
+  "quality": "Imported quantized MCCFR blueprint for an abstract 100-BB game; equilibrium error is not independently certified.",
+  "gto_certified": false,
+  "live_play_ready": false
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "v4-private-lab-release",
+  "policy_sha256": "3974ead9380f83af9721d2d9101e6734d18c4f92babbf350e7f3d79990e57165",
+  "checkpoint_sha256": "e1c633cc3cba5c61c1d3d7bd244f51d99b55038118f941a4bdd70bb96cf31042",
+  "shortstack_sha256": "d43a2c3f9254aa11811d28a3d8870db39aa922a3bcf980ebbadb384432edc5b8",
+  "teacher_guard": {
+    "kind": "teacher-guarded-neural-distillation",
+    "checkpoint_sha256": "e1c633cc3cba5c61c1d3d7bd244f51d99b55038118f941a4bdd70bb96cf31042",
+    "max_kl": 0.01,
+    "max_tv": 0.025,
+    "max_allin_probability_change": 0.005
+  },
+  "test_counts": {
+    "python": 26,
+    "node_project": 12,
+    "arena": 9
+  },
+  "room_edges_checked": 63874,
+  "paired_comparison": "models/v4-vs-v3-change.json",
+  "independent_benchmark": "models/v4-independent-benchmark.json",
+  "private_lab_trial_ready": true,
+  "gto_certified": false,
+  "known_weakness": "Negative observed result against Pressure at 25 BB; source main blueprint trained at 100 BB."
+}

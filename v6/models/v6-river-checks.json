@@ -1,0 +1,10 @@
+{
+  "schema": "v6-actual-checks",
+  "checkpoint": "models/deepcfr-v6/hunl-river-cfr-01/policy.pt",
+  "checkpoint_sha256": "cd856c46d0da0414c9c9ed17f36295b99f37b89bd44be9bebdde877ee8da578f",
+  "python_tests": 18,
+  "python_passed": true,
+  "node_tests": 4,
+  "node_passed": true,
+  "all_passed": true
+}

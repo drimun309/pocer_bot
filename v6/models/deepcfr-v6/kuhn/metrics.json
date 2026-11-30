@@ -1,0 +1,39 @@
+{
+  "schema": "deep-cfr-v6-average-policy",
+  "game": "kuhn",
+  "args": {
+    "game": "kuhn",
+    "iterations": 1,
+    "traversals": 128,
+    "advantage_steps": 200,
+    "policy_steps": 2500,
+    "capacity": 50000,
+    "width": 64,
+    "depths": [
+      20,
+      40
+    ],
+    "seed": 20261108,
+    "name": null,
+    "resume": "models/deepcfr-v6/kuhn/resume.pt"
+  },
+  "iteration": 101,
+  "policy_loss": 3.140065908432007,
+  "elapsed_seconds": 9.00888759999907,
+  "checkpoint_sha256": "f5aaebba105129104dd645f91cb6b18dd094b58861050d0c0581b3c33183c497",
+  "average_strategy_rows": 47517,
+  "advantage_rows": [
+    18763,
+    12928
+  ],
+  "full_nlhe_gto_certified": false,
+  "uniform_exploitability": 0.45833333333333326,
+  "deep_cfr_exploitability": 0.024466251723701427,
+  "tabular_cfr_exploitability": 0.0009376166469929614,
+  "self_play_value": [
+    -0.05349300279643887,
+    0.05349300279643887
+  ],
+  "improved_over_uniform": true,
+  "known_value_player0": -0.05555555555555555
+}

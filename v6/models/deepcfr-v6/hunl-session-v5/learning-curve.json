@@ -1,0 +1,626 @@
+[
+  {
+    "epoch": 1,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.9826613068580627,
+        "teacher_kl": 0.7073301076889038,
+        "top_action_agreement": 0.6604900360107422
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.9940280914306641,
+          "teacher_kl": 0.6804021596908569,
+          "top_action_agreement": 0.617560088634491
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.961331844329834,
+          "teacher_kl": 0.7268940210342407,
+          "top_action_agreement": 0.6875865459442139
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.9801630973815918,
+          "teacher_kl": 0.708615243434906,
+          "top_action_agreement": 0.692176878452301
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 1.0013494491577148,
+          "teacher_kl": 0.7352036237716675,
+          "top_action_agreement": 0.6710590720176697
+        }
+      }
+    },
+    "best_epoch": 1,
+    "elapsed_seconds": 0.18972369999755756
+  },
+  {
+    "epoch": 2,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.8900938034057617,
+        "teacher_kl": 0.6147627830505371,
+        "top_action_agreement": 0.7003325819969177
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.8369647860527039,
+          "teacher_kl": 0.523338794708252,
+          "top_action_agreement": 0.7081331014633179
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.9033429026603699,
+          "teacher_kl": 0.6689050793647766,
+          "top_action_agreement": 0.7009690999984741
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.9298790097236633,
+          "teacher_kl": 0.6583311557769775,
+          "top_action_agreement": 0.6993197202682495
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.9452617168426514,
+          "teacher_kl": 0.6791159510612488,
+          "top_action_agreement": 0.6798438429832458
+        }
+      }
+    },
+    "best_epoch": 2,
+    "elapsed_seconds": 0.3841474000000744
+  },
+  {
+    "epoch": 3,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.8193454146385193,
+        "teacher_kl": 0.5440143346786499,
+        "top_action_agreement": 0.7192696928977966
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.7363443970680237,
+          "teacher_kl": 0.42271849513053894,
+          "top_action_agreement": 0.7565619349479675
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.831027626991272,
+          "teacher_kl": 0.5965899229049683,
+          "top_action_agreement": 0.7069681882858276
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.8895209431648254,
+          "teacher_kl": 0.6179730892181396,
+          "top_action_agreement": 0.7010204195976257
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.9130927920341492,
+          "teacher_kl": 0.6469469666481018,
+          "top_action_agreement": 0.6730112433433533
+        }
+      }
+    },
+    "best_epoch": 3,
+    "elapsed_seconds": 0.5668883999969694
+  },
+  {
+    "epoch": 4,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.786803126335144,
+        "teacher_kl": 0.5114721059799194,
+        "top_action_agreement": 0.7325731515884399
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.6715434789657593,
+          "teacher_kl": 0.35791754722595215,
+          "top_action_agreement": 0.7855822443962097
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.8063991069793701,
+          "teacher_kl": 0.5719614624977112,
+          "top_action_agreement": 0.7078911066055298
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.8922053575515747,
+          "teacher_kl": 0.6206575632095337,
+          "top_action_agreement": 0.7081632614135742
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.8984403014183044,
+          "teacher_kl": 0.6322943568229675,
+          "top_action_agreement": 0.6798438429832458
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 0.7385616999999911
+  },
+  {
+    "epoch": 5,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.7613511681556702,
+        "teacher_kl": 0.48602011799812317,
+        "top_action_agreement": 0.7426865100860596
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.6101441383361816,
+          "teacher_kl": 0.2965182065963745,
+          "top_action_agreement": 0.8140480518341064
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.7987524271011353,
+          "teacher_kl": 0.564314603805542,
+          "top_action_agreement": 0.7108906507492065
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.893637478351593,
+          "teacher_kl": 0.622089684009552,
+          "top_action_agreement": 0.7071428298950195
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.8916640281677246,
+          "teacher_kl": 0.625518262386322,
+          "top_action_agreement": 0.6725232005119324
+        }
+      }
+    },
+    "best_epoch": 5,
+    "elapsed_seconds": 0.916397799999686
+  },
+  {
+    "epoch": 6,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.7440648674964905,
+        "teacher_kl": 0.46873369812965393,
+        "top_action_agreement": 0.746691107749939
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.5701481699943542,
+          "teacher_kl": 0.25652220845222473,
+          "top_action_agreement": 0.8364140391349792
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.7784059643745422,
+          "teacher_kl": 0.5439680814743042,
+          "top_action_agreement": 0.7113521099090576
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.9011824131011963,
+          "teacher_kl": 0.6296345591545105,
+          "top_action_agreement": 0.6938775777816772
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.905181884765625,
+          "teacher_kl": 0.6390360593795776,
+          "top_action_agreement": 0.6603221297264099
+        }
+      }
+    },
+    "best_epoch": 6,
+    "elapsed_seconds": 1.111558699998568
+  },
+  {
+    "epoch": 7,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.7479719519615173,
+        "teacher_kl": 0.47264087200164795,
+        "top_action_agreement": 0.7504920959472656
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.5478877425193787,
+          "teacher_kl": 0.23426178097724915,
+          "top_action_agreement": 0.8462107181549072
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.8042612075805664,
+          "teacher_kl": 0.5698233246803284,
+          "top_action_agreement": 0.7097369432449341
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.9237670302391052,
+          "teacher_kl": 0.652219295501709,
+          "top_action_agreement": 0.6945578455924988
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.9049563407897949,
+          "teacher_kl": 0.638810396194458,
+          "top_action_agreement": 0.6642264723777771
+        }
+      }
+    },
+    "best_epoch": 6,
+    "elapsed_seconds": 1.294064999998227
+  },
+  {
+    "epoch": 8,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.7419140934944153,
+        "teacher_kl": 0.4665829837322235,
+        "top_action_agreement": 0.7537500858306885
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.528760552406311,
+          "teacher_kl": 0.21513454616069794,
+          "top_action_agreement": 0.8578557968139648
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.7991154789924622,
+          "teacher_kl": 0.5646777749061584,
+          "top_action_agreement": 0.7090447545051575
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.9391529560089111,
+          "teacher_kl": 0.6676050424575806,
+          "top_action_agreement": 0.6942176818847656
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.9007077813148499,
+          "teacher_kl": 0.6345618963241577,
+          "top_action_agreement": 0.6588580012321472
+        }
+      }
+    },
+    "best_epoch": 8,
+    "elapsed_seconds": 1.4786762000003364
+  },
+  {
+    "epoch": 9,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.7448949813842773,
+        "teacher_kl": 0.4695638418197632,
+        "top_action_agreement": 0.7562614679336548
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.5287421941757202,
+          "teacher_kl": 0.21511615812778473,
+          "top_action_agreement": 0.8641404509544373
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.8004536032676697,
+          "teacher_kl": 0.566015899181366,
+          "top_action_agreement": 0.7104291915893555
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.9438388347625732,
+          "teacher_kl": 0.6722909212112427,
+          "top_action_agreement": 0.690816342830658
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.9126356840133667,
+          "teacher_kl": 0.6464898586273193,
+          "top_action_agreement": 0.6622743010520935
+        }
+      }
+    },
+    "best_epoch": 8,
+    "elapsed_seconds": 1.659943499998917
+  },
+  {
+    "epoch": 10,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.74880450963974,
+        "teacher_kl": 0.47347351908683777,
+        "top_action_agreement": 0.7554469704627991
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.5110042691230774,
+          "teacher_kl": 0.1973782628774643,
+          "top_action_agreement": 0.8682070374488831
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.822806715965271,
+          "teacher_kl": 0.5883690714836121,
+          "top_action_agreement": 0.7101984024047852
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.9579455852508545,
+          "teacher_kl": 0.6863977909088135,
+          "top_action_agreement": 0.6877551078796387
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.9200592041015625,
+          "teacher_kl": 0.6539133191108704,
+          "top_action_agreement": 0.6505612730979919
+        }
+      }
+    },
+    "best_epoch": 8,
+    "elapsed_seconds": 1.8418321999997715
+  },
+  {
+    "epoch": 11,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.7585098147392273,
+        "teacher_kl": 0.48317864537239075,
+        "top_action_agreement": 0.7513744831085205
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.5065155029296875,
+          "teacher_kl": 0.1928894817829132,
+          "top_action_agreement": 0.8724583983421326
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.8355297446250916,
+          "teacher_kl": 0.6010920405387878,
+          "top_action_agreement": 0.7037379145622253
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.9882240295410156,
+          "teacher_kl": 0.7166762351989746,
+          "top_action_agreement": 0.6727890968322754
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.9313377737998962,
+          "teacher_kl": 0.6651919484138489,
+          "top_action_agreement": 0.6451928019523621
+        }
+      }
+    },
+    "best_epoch": 8,
+    "elapsed_seconds": 2.0178281999978935
+  },
+  {
+    "epoch": 12,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.7507365942001343,
+        "teacher_kl": 0.4754054844379425,
+        "top_action_agreement": 0.7498812079429626
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.5069963335990906,
+          "teacher_kl": 0.19337038695812225,
+          "top_action_agreement": 0.872643232345581
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.8107305765151978,
+          "teacher_kl": 0.5762927532196045,
+          "top_action_agreement": 0.7028149366378784
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 0.9800989031791687,
+          "teacher_kl": 0.7085512280464172,
+          "top_action_agreement": 0.6659864187240601
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.9382889270782471,
+          "teacher_kl": 0.6721431612968445,
+          "top_action_agreement": 0.645680844783783
+        }
+      }
+    },
+    "best_epoch": 8,
+    "elapsed_seconds": 2.2071806999992987
+  },
+  {
+    "epoch": 13,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.768189549446106,
+        "teacher_kl": 0.4928584396839142,
+        "top_action_agreement": 0.7451978325843811
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.5084469318389893,
+          "teacher_kl": 0.19482092559337616,
+          "top_action_agreement": 0.8713493347167969
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.8421218395233154,
+          "teacher_kl": 0.6076840162277222,
+          "top_action_agreement": 0.7051222920417786
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 1.001287579536438,
+          "teacher_kl": 0.7297399044036865,
+          "top_action_agreement": 0.6503401398658752
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.963151216506958,
+          "teacher_kl": 0.6970053911209106,
+          "top_action_agreement": 0.6329917311668396
+        }
+      }
+    },
+    "best_epoch": 8,
+    "elapsed_seconds": 2.3861746000002313
+  },
+  {
+    "epoch": 14,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.7779220342636108,
+        "teacher_kl": 0.5025908946990967,
+        "top_action_agreement": 0.7394963502883911
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.5024911761283875,
+          "teacher_kl": 0.18886519968509674,
+          "top_action_agreement": 0.8767098188400269
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.8515148162841797,
+          "teacher_kl": 0.6170770525932312,
+          "top_action_agreement": 0.6998153924942017
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 1.025076985359192,
+          "teacher_kl": 0.7535292506217957,
+          "top_action_agreement": 0.6380952596664429
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.9948540329933167,
+          "teacher_kl": 0.7287082672119141,
+          "top_action_agreement": 0.6066373586654663
+        }
+      }
+    },
+    "best_epoch": 8,
+    "elapsed_seconds": 2.5796403999993345
+  },
+  {
+    "epoch": 15,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.7751621007919312,
+        "teacher_kl": 0.499830961227417,
+        "top_action_agreement": 0.7477771043777466
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.4967641234397888,
+          "teacher_kl": 0.1831381469964981,
+          "top_action_agreement": 0.8744916915893555
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.8568912744522095,
+          "teacher_kl": 0.6224534511566162,
+          "top_action_agreement": 0.7018920183181763
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 1.0269700288772583,
+          "teacher_kl": 0.7554222345352173,
+          "top_action_agreement": 0.6591836810112
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 0.976041853427887,
+          "teacher_kl": 0.7098960876464844,
+          "top_action_agreement": 0.6373841166496277
+        }
+      }
+    },
+    "best_epoch": 8,
+    "elapsed_seconds": 2.765628499997547
+  },
+  {
+    "epoch": 16,
+    "validation": {
+      "overall": {
+        "rows": 14733,
+        "cross_entropy": 0.7979220747947693,
+        "teacher_kl": 0.5225910544395447,
+        "top_action_agreement": 0.746080219745636
+      },
+      "by_street": {
+        "preflop": {
+          "rows": 5410,
+          "cross_entropy": 0.497225821018219,
+          "teacher_kl": 0.18359985947608948,
+          "top_action_agreement": 0.8781885504722595
+        },
+        "flop": {
+          "rows": 4334,
+          "cross_entropy": 0.886941134929657,
+          "teacher_kl": 0.6525033116340637,
+          "top_action_agreement": 0.7023534774780273
+        },
+        "turn": {
+          "rows": 2940,
+          "cross_entropy": 1.0737621784210205,
+          "teacher_kl": 0.8022143840789795,
+          "top_action_agreement": 0.6445578336715698
+        },
+        "river": {
+          "rows": 2049,
+          "cross_entropy": 1.0077753067016602,
+          "teacher_kl": 0.7416295409202576,
+          "top_action_agreement": 0.6354319453239441
+        }
+      }
+    },
+    "best_epoch": 8,
+    "elapsed_seconds": 2.9468725999977323
+  }
+]

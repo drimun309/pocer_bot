@@ -1,0 +1,159 @@
+{
+  "schema": "river-soft-policy-v2",
+  "seed": 20261107,
+  "torch_version": "2.15.0+cpu",
+  "device": "cpu",
+  "epochs": 13,
+  "epoch_limit": 60,
+  "best_epoch": 3,
+  "data_directory": "data\\gto\\river-expanded",
+  "samples_per_epoch": 30000,
+  "split_rows": {
+    "train": 212847,
+    "validation": 48094,
+    "test": 48771
+  },
+  "dataset_sha256": "761db2567bca224e1dd751629ec98aaf05680520ed3f1f7148ea894f1de49f43",
+  "checkpoint_sha256": "cac528a5fe8124c01153f89f3b247d2eb1d335846151e6ab12e17e9689c6c255",
+  "metrics": {
+    "train": {
+      "kl": 0.25020611701466666,
+      "tv": 0.19571940086417738,
+      "uniform_kl": 1.154243027627965,
+      "uniform_tv": 0.6627428515028497
+    },
+    "validation": {
+      "kl": 0.47339609298012447,
+      "tv": 0.2764137726952976,
+      "uniform_kl": 1.1925205022449015,
+      "uniform_tv": 0.6762971810133526
+    },
+    "test": {
+      "kl": 0.6224760366293354,
+      "tv": 0.2958817622324517,
+      "uniform_kl": 1.1709328125625997,
+      "uniform_tv": 0.6680509909939466
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "validation": {
+        "kl": 0.5379702977004693,
+        "tv": 0.36797430644144746,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 2,
+      "validation": {
+        "kl": 0.4820014698186056,
+        "tv": 0.30511446831565575,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 3,
+      "validation": {
+        "kl": 0.47339609298012447,
+        "tv": 0.2764137726952976,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 4,
+      "validation": {
+        "kl": 0.4810434971975689,
+        "tv": 0.26343862101330884,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 5,
+      "validation": {
+        "kl": 0.4969807240143771,
+        "tv": 0.25912250302366635,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 6,
+      "validation": {
+        "kl": 0.5125398223283913,
+        "tv": 0.2608476794519433,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 7,
+      "validation": {
+        "kl": 0.6013279689078009,
+        "tv": 0.25975102221907914,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 8,
+      "validation": {
+        "kl": 0.5492474012740943,
+        "tv": 0.2573874222038416,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 9,
+      "validation": {
+        "kl": 0.5867107393870036,
+        "tv": 0.25064751166781346,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 10,
+      "validation": {
+        "kl": 0.6260713552803291,
+        "tv": 0.2575917941084298,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 11,
+      "validation": {
+        "kl": 0.642010468319483,
+        "tv": 0.2554972577749355,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 12,
+      "validation": {
+        "kl": 0.6628044020660012,
+        "tv": 0.262046771587815,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    },
+    {
+      "epoch": 13,
+      "validation": {
+        "kl": 0.6764289002402026,
+        "tv": 0.2612872099745696,
+        "uniform_kl": 1.1925205022449015,
+        "uniform_tv": 0.6762971810133526
+      }
+    }
+  ],
+  "live_play_ready": false,
+  "meaning": "Reach-weighted imitation KL/TV on board-disjoint splits; not exploitability or poker win rate."
+}

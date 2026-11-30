@@ -1,0 +1,16 @@
+.tools/
+.venv/
+.cache/
+.reference/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+токен.txt
+*token*.txt
+data/gto/
+data/preflop/
+models/
+.runtime/
+

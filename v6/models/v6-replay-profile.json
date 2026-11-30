@@ -1,0 +1,29 @@
+{
+  "strategy": {
+    "streets": [
+      12500,
+      12500,
+      12500,
+      12500
+    ],
+    "preflop_classes": 169
+  },
+  "advantage0": {
+    "streets": [
+      12500,
+      12500,
+      12500,
+      12500
+    ],
+    "preflop_classes": 169
+  },
+  "advantage1": {
+    "streets": [
+      5620,
+      12500,
+      12500,
+      12500
+    ],
+    "preflop_classes": 169
+  }
+}

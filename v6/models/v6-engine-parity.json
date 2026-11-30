@@ -1,0 +1,12 @@
+{
+  "schema": "v6-room-engine-parity",
+  "hands": 2000,
+  "transitions": 7398,
+  "showdowns": 1182,
+  "refunds": 1480,
+  "buttons": [
+    0,
+    1
+  ],
+  "all_states_identical": true
+}

@@ -1,0 +1,2 @@
+# Policy and frozen-runtime manifests verify the original bytes on every platform.
+* -text

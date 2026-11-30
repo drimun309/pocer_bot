@@ -1,0 +1,94 @@
+{
+  "schema": "v6-session-experiment-v1",
+  "created_at": "2026-11-08T13:13:44.605740+00:00",
+  "dataset_manifest": "data/sessions/v5-20261107-08-snapshot-01/manifest.json",
+  "snapshot_days": {
+    "2026-11-07": 5259,
+    "2026-11-08": 32574
+  },
+  "archived_decisions": 37833,
+  "hands_with_decisions": 13015,
+  "train_rows": 22319,
+  "validation_rows": 14733,
+  "training_method": "supervised-v5-session-finetune",
+  "model": "models/deepcfr-v6/hunl-session-v5/policy.pt",
+  "checkpoint_sha256": "d473f2c81e7ab89efee6b60791c8ff837548da7e08525a50982ae41bc26a8a6e",
+  "initial_validation": {
+    "rows": 14733,
+    "cross_entropy": 2.179076671600342,
+    "teacher_kl": 1.9037455320358276,
+    "top_action_agreement": 0.20824000239372253
+  },
+  "final_validation": {
+    "rows": 14733,
+    "cross_entropy": 0.7419140934944153,
+    "teacher_kl": 0.4665829837322235,
+    "top_action_agreement": 0.7537500858306885
+  },
+  "best_epoch": 8,
+  "checks": {
+    "schema": "v6-actual-checks",
+    "checkpoint": "models/deepcfr-v6/hunl-session-v5/policy.pt",
+    "checkpoint_sha256": "d473f2c81e7ab89efee6b60791c8ff837548da7e08525a50982ae41bc26a8a6e",
+    "python_tests": 13,
+    "python_passed": true,
+    "node_tests": 4,
+    "node_passed": true,
+    "all_passed": true
+  },
+  "model_identity_matches": true,
+  "comparison": "models/v6-session-evaluation.json",
+  "paired_hands_per_variant": 1600,
+  "matches_per_variant": 40,
+  "match_wins": {
+    "v5": 26,
+    "v6": 18
+  },
+  "fixed_improvement_bb_per100": {
+    "v5": {
+      "clusters": 200,
+      "mean": 47,
+      "approximate95CI": [
+        -37.20151306247442,
+        131.20151306247442
+      ]
+    },
+    "monteCarlo": {
+      "clusters": 200,
+      "mean": -14.375,
+      "approximate95CI": [
+        -93.6309343996575,
+        64.8809343996575
+      ]
+    },
+    "pressure": {
+      "clusters": 200,
+      "mean": -92.745,
+      "approximate95CI": [
+        -183.1557821073689,
+        -2.334217892631102
+      ]
+    },
+    "rock": {
+      "clusters": 200,
+      "mean": -1.505,
+      "approximate95CI": [
+        -21.016648872105673,
+        18.006648872105675
+      ]
+    }
+  },
+  "independent_release_test": false,
+  "poker_improvement_demonstrated": false,
+  "private_lab_trial_ready": false,
+  "live_deployment_performed": false,
+  "server_archive_complete": false,
+  "full_nlhe_gto_certified": false,
+  "playing_v5": {
+    "pid": 20704,
+    "connected": true,
+    "model": "range-ev-v5",
+    "startedAt": "2026-11-08T08:13:24.639Z"
+  },
+  "next_step": "Use recorded information sets to evaluate alternative actions; keep outcome-dependent labels and future cards out of features. New labels require an explicit opponent model or counterfactual simulations, not hindsight winner filtering."
+}

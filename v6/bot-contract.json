@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pokerroom:bot:lab-v1",
+  "title": "Pokerroom Bot Contract · lab-v1",
+  "description": "WebSocket JSON messages. Authenticate using Authorization: Bearer <personal bot token>. Reserve a seat in the account UI. Token identifies the bot and its owner; a client cannot select its owner or seat in hello.",
+  "oneOf": [
+    {"type":"object","required":["type"],"properties":{"type":{"const":"hello"},"protocol":{"const":"lab-v1"},"name":{"type":"string"},"strategy":{"type":"string"},"samples":{"type":["integer","null"]}},"additionalProperties":false},
+    {"type":"object","required":["type","requestId","action"],"properties":{"type":{"const":"action.submit"},"requestId":{"type":"string"},"action":{"$ref":"#/$defs/action"}},"additionalProperties":false},
+    {"type":"object","required":["type","protocol","botId","tableId","seat"],"properties":{"type":{"const":"session.accepted"},"protocol":{"const":"lab-v1"},"botId":{"type":"string"},"tableId":{"type":["string","null"]},"seat":{"type":["integer","null"],"enum":[0,1,null]}},"additionalProperties":false},
+    {"type":"object","required":["type","protocol","tableId","matchId","requestId","expiresAt","state"],"properties":{"type":{"const":"action.request"},"protocol":{"const":"lab-v1"},"tableId":{"type":"string"},"matchId":{"type":"string"},"requestId":{"type":"string"},"expiresAt":{"type":"integer","description":"Unix UTC milliseconds"},"state":{"$ref":"#/$defs/state"}},"additionalProperties":false},
+    {"type":"object","required":["type","requestId"],"properties":{"type":{"enum":["action.received","action.rejected"]},"requestId":{"type":"string"},"reason":{"type":"string"}},"additionalProperties":false},
+    {"type":"object","required":["type","tableId","seat"],"properties":{"type":{"const":"seat.assigned"},"tableId":{"type":"string"},"seat":{"enum":[0,1]}},"additionalProperties":false},
+    {"type":"object","required":["type"],"properties":{"type":{"const":"seat.released"}},"additionalProperties":false},
+    {"type":"object","required":["type","reason"],"properties":{"type":{"const":"error"},"reason":{"type":"string"}},"additionalProperties":false}
+  ],
+  "$defs": {
+    "chips":{"type":"integer","minimum":0,"maximum":2000000},
+    "card":{"type":"string","pattern":"^[2-9TJQKA][cdhs]$"},
+    "action":{"oneOf":[
+      {"type":"object","required":["kind"],"properties":{"kind":{"enum":["fold","check","call"]}},"additionalProperties":false},
+      {"type":"object","required":["kind","amount"],"properties":{"kind":{"const":"raise_to"},"amount":{"$ref":"#/$defs/chips","description":"Total contribution on the current street, including already contributed chips"}},"additionalProperties":false}
+    ]},
+    "state":{
+      "type":"object","required":["hand","button","street","actor","board","pot","bigBlind","hero","opponent","legal","history"],
+      "properties":{
+        "hand":{"type":"integer","minimum":1},"button":{"enum":[0,1]},"street":{"enum":["preflop","flop","turn","river"]},"actor":{"enum":[0,1]},
+        "board":{"type":"array","items":{"$ref":"#/$defs/card"},"maxItems":5,"uniqueItems":true},"pot":{"$ref":"#/$defs/chips"},"bigBlind":{"type":"integer","minimum":1,"maximum":999999},
+        "hero":{"type":"object","required":["seat","stack","contribution","total","cards"],"properties":{"seat":{"enum":[0,1]},"stack":{"$ref":"#/$defs/chips"},"contribution":{"$ref":"#/$defs/chips"},"total":{"$ref":"#/$defs/chips"},"cards":{"type":"array","items":{"$ref":"#/$defs/card"},"minItems":2,"maxItems":2,"uniqueItems":true},"lastAction":{"type":["object","null"]}}},
+        "opponent":{"type":"object","required":["seat","stack","contribution","total"],"properties":{"seat":{"enum":[0,1]},"stack":{"$ref":"#/$defs/chips"},"contribution":{"$ref":"#/$defs/chips"},"total":{"$ref":"#/$defs/chips"}},"additionalProperties":false},
+        "legal":{"type":"object","required":["fold","check","call","raiseTo"],"properties":{"fold":{"type":"boolean"},"check":{"type":"boolean"},"call":{"type":["integer","null"],"minimum":0},"raiseTo":{"oneOf":[{"type":"null"},{"type":"object","required":["min","max"],"properties":{"min":{"$ref":"#/$defs/chips"},"max":{"$ref":"#/$defs/chips"}},"additionalProperties":false}]}},"additionalProperties":false},
+        "history":{"type":"array","items":{"type":"object","required":["index","street","kind","seat","amount","pot"],"properties":{"index":{"type":"integer"},"street":{"type":"string"},"kind":{"type":"string"},"seat":{"type":["integer","null"]},"amount":{"type":["integer","null"]},"pot":{"$ref":"#/$defs/chips"}}}}
+      },"additionalProperties":false
+    }
+  }
+}

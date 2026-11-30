@@ -1,0 +1,292 @@
+{
+  "schema": "gto-river-seed-v1",
+  "room_commit": "1189a3f58af5efa97df68463ad0839231cc88a08",
+  "scope": "Expanded conditional HU river games with uniform ranges; preflop blueprint data remain separately labelled. Four fresh board-isomorphism-disjoint test boards. Not ready for live play.",
+  "big_blind": 100,
+  "pot": 600,
+  "effective_stack": 9700,
+  "ranges": {
+    "ip": "uniform",
+    "oop": "uniform"
+  },
+  "bet_sizes_pct": [
+    50,
+    100
+  ],
+  "raise_sizes_pct": [
+    100
+  ],
+  "all_in": true,
+  "all_in_threshold": 0.67,
+  "accuracy_pct_pot": 0.1,
+  "max_iterations": 10000,
+  "threads": 6,
+  "timeout_seconds": 180,
+  "scenarios": [
+    {
+      "id": "river-dry",
+      "board": [
+        "As",
+        "7d",
+        "2c",
+        "Jh",
+        "9s"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "river-paired",
+      "board": [
+        "Kh",
+        "Kd",
+        "8c",
+        "4s",
+        "2h"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "river-flush",
+      "board": [
+        "Qs",
+        "9s",
+        "4s",
+        "6d",
+        "2c"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "river-straight",
+      "board": [
+        "9h",
+        "8d",
+        "7s",
+        "6c",
+        "2d"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "river-validation",
+      "board": [
+        "Ac",
+        "Jc",
+        "5d",
+        "Ts",
+        "3c"
+      ],
+      "split": "validation"
+    },
+    {
+      "id": "river-test",
+      "board": [
+        "Kc",
+        "Qd",
+        "8h",
+        "5s",
+        "3d"
+      ],
+      "split": "validation"
+    },
+    {
+      "id": "expanded-train-01",
+      "board": [
+        "7c",
+        "9c",
+        "5h",
+        "6s",
+        "8c"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-02",
+      "board": [
+        "Ts",
+        "2c",
+        "Ac",
+        "Qh",
+        "8s"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-03",
+      "board": [
+        "3d",
+        "8s",
+        "Kc",
+        "3h",
+        "2c"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-04",
+      "board": [
+        "7s",
+        "6s",
+        "Qh",
+        "8d",
+        "Ah"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-05",
+      "board": [
+        "9d",
+        "3d",
+        "6c",
+        "Ah",
+        "7s"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-06",
+      "board": [
+        "Kc",
+        "8s",
+        "2c",
+        "Jc",
+        "7d"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-07",
+      "board": [
+        "5c",
+        "8s",
+        "8d",
+        "9s",
+        "Qd"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-08",
+      "board": [
+        "4s",
+        "2c",
+        "Ad",
+        "8d",
+        "Kc"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-09",
+      "board": [
+        "Ad",
+        "9s",
+        "Qs",
+        "3h",
+        "9c"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-10",
+      "board": [
+        "9d",
+        "Kd",
+        "9s",
+        "3c",
+        "As"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-11",
+      "board": [
+        "Ts",
+        "8c",
+        "Qd",
+        "Tc",
+        "3d"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-train-12",
+      "board": [
+        "As",
+        "3d",
+        "Qc",
+        "Kc",
+        "Ah"
+      ],
+      "split": "train"
+    },
+    {
+      "id": "expanded-validation-01",
+      "board": [
+        "Qc",
+        "7h",
+        "2s",
+        "6d",
+        "9s"
+      ],
+      "split": "validation"
+    },
+    {
+      "id": "expanded-validation-02",
+      "board": [
+        "4d",
+        "2c",
+        "6c",
+        "Td",
+        "8d"
+      ],
+      "split": "validation"
+    },
+    {
+      "id": "expanded-test-01",
+      "board": [
+        "3h",
+        "6c",
+        "Ah",
+        "8d",
+        "Qc"
+      ],
+      "split": "test"
+    },
+    {
+      "id": "expanded-test-02",
+      "board": [
+        "5d",
+        "2h",
+        "2c",
+        "Tc",
+        "Ks"
+      ],
+      "split": "test"
+    },
+    {
+      "id": "expanded-test-03",
+      "board": [
+        "Kh",
+        "Ts",
+        "7s",
+        "As",
+        "3h"
+      ],
+      "split": "test"
+    },
+    {
+      "id": "expanded-test-04",
+      "board": [
+        "4d",
+        "6s",
+        "9s",
+        "7d",
+        "4c"
+      ],
+      "split": "test"
+    }
+  ],
+  "dataset_id": "river-expanded"
+}

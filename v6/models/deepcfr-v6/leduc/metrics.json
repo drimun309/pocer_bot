@@ -1,0 +1,38 @@
+{
+  "schema": "deep-cfr-v6-average-policy",
+  "game": "leduc",
+  "args": {
+    "game": "leduc",
+    "iterations": 100,
+    "traversals": 256,
+    "advantage_steps": 375,
+    "policy_steps": 5000,
+    "capacity": 50000,
+    "width": 64,
+    "depths": [
+      20,
+      40
+    ],
+    "seed": 20261108,
+    "name": null,
+    "resume": "models/deepcfr-v6/leduc/resume.pt"
+  },
+  "iteration": 200,
+  "policy_loss": 8.715130805969238,
+  "elapsed_seconds": 329.16767869999967,
+  "checkpoint_sha256": "ac76bafbfa2ac747db9776122839d50ff889bf30194f4829e730006ac12bb03b",
+  "average_strategy_rows": 50000,
+  "advantage_rows": [
+    50000,
+    50000
+  ],
+  "full_nlhe_gto_certified": false,
+  "uniform_exploitability": 2.373611111111111,
+  "deep_cfr_exploitability": 0.2927498295515602,
+  "tabular_cfr_exploitability": 0.011817810259786288,
+  "self_play_value": [
+    -0.11695460984176487,
+    0.11695460984176487
+  ],
+  "improved_over_uniform": true
+}

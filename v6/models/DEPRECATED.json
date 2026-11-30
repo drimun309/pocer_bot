@@ -1,0 +1,6 @@
+{
+  "river-seed.pt": "Obsolete feature schema and incorrect paid-chip interpretation of repeated TexasSolver raises. Do not use.",
+  "river-seed-metrics.json": "Historical diagnostic only; invalid as a quality claim after the exporter semantics correction.",
+  "replacement_dataset_schema": "gto-river-dataset-v2-paid-chips",
+  "replacement_feature_schema": "river-soft-policy-v2"
+}

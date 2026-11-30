@@ -1,0 +1,18 @@
+{
+  "schema": "full-blueprint-v4-source",
+  "repository": "https://github.com/hellomate2/gto-poker-overlay",
+  "source_commit": "e4b8791dc1bbbfcf4c92fff79a83821ee0194fc3",
+  "policy_sha256": "dd902f61962ab68902e6d72f3d9936e3361709a242c896480d4a73f4c2e8326c",
+  "room_commit": "1189a3f58af5efa97df68463ad0839231cc88a08",
+  "quality": "Imported quantized MCCFR blueprint for an abstract 100-BB game; equilibrium error is not independently certified.",
+  "gto_certified": false,
+  "live_play_ready": false,
+  "assets": {
+    "policy.gpobp.gz": "dd902f61962ab68902e6d72f3d9936e3361709a242c896480d4a73f4c2e8326c",
+    "flop.u8.gz": "d010c136f874ccf4824928f77d4bd3e1e3ef9eab0d29a4004d82fa11059d525e",
+    "turn.u8.gz": "c6caedb688e947a155d5cea3a6c8ae050453b7b18a5f6db97c5f878f9d4d1165",
+    "boards.u32.gz": "1d4f4c5b30b87601f3da3bd463820482457c1334a5ad27d12d2f81b6399ccdba",
+    "meta.json": "60926eda6be831736f4b273b359c34f3b15a004a4bb908564f805944c88dd48b"
+  },
+  "scope": "Published quantized 100-BB full-game abstract MCCFR teacher; independent equilibrium error is not certified."
+}

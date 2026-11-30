@@ -1,0 +1,266 @@
+{
+  "schema": "v6-river-experiment-v1",
+  "at": "2026-11-08T14:08:16.709234+00:00",
+  "checkpoint": "models/deepcfr-v6/hunl-river-cfr-01/policy.pt",
+  "checkpoint_sha256": "cd856c46d0da0414c9c9ed17f36295b99f37b89bd44be9bebdde877ee8da578f",
+  "training_method": "supervised-river-cfr-plus",
+  "policy_streets": [
+    "river"
+  ],
+  "other_streets": "frozen V5",
+  "feature_schema": "public-river-ranges-v1",
+  "input_size": 890,
+  "teacher_roots": 96,
+  "training_rows": 18481,
+  "validation_rows": 6154,
+  "mean_teacher_exploitability_bb": 0.09348554959287868,
+  "max_teacher_gap_fraction_of_pot": 0.013138938327626177,
+  "initial_validation": {
+    "rows": 6154,
+    "cross_entropy": 1.939765453338623,
+    "teacher_kl": 1.255413293838501,
+    "top_action_agreement": 0.5077998042106628
+  },
+  "final_validation": {
+    "rows": 6154,
+    "cross_entropy": 1.1693295240402222,
+    "teacher_kl": 0.4849773645401001,
+    "top_action_agreement": 0.5817354321479797
+  },
+  "checks": {
+    "schema": "v6-actual-checks",
+    "checkpoint": "models/deepcfr-v6/hunl-river-cfr-01/policy.pt",
+    "checkpoint_sha256": "cd856c46d0da0414c9c9ed17f36295b99f37b89bd44be9bebdde877ee8da578f",
+    "python_tests": 18,
+    "python_passed": true,
+    "node_tests": 4,
+    "node_passed": true,
+    "all_passed": true
+  },
+  "comparisons": {
+    "guarded": {
+      "paired_hands_per_version": 1600,
+      "matches_per_version": 40,
+      "seed": "v6-river-development-20261108-01",
+      "wins": {
+        "v5": 24,
+        "v6": 26
+      },
+      "by_opponent_matches": {
+        "v5": {
+          "v5": {
+            "wins": 4,
+            "losses": 6,
+            "censored": 0
+          },
+          "v6": {
+            "wins": 4,
+            "losses": 6,
+            "censored": 0
+          }
+        },
+        "monteCarlo": {
+          "v5": {
+            "wins": 6,
+            "losses": 4,
+            "censored": 0
+          },
+          "v6": {
+            "wins": 7,
+            "losses": 3,
+            "censored": 0
+          }
+        },
+        "pressure": {
+          "v5": {
+            "wins": 5,
+            "losses": 5,
+            "censored": 0
+          },
+          "v6": {
+            "wins": 6,
+            "losses": 4,
+            "censored": 0
+          }
+        },
+        "rock": {
+          "v5": {
+            "wins": 9,
+            "losses": 1,
+            "censored": 0
+          },
+          "v6": {
+            "wins": 9,
+            "losses": 1,
+            "censored": 0
+          }
+        }
+      },
+      "fixed_improvements_bb100": {
+        "v5": {
+          "clusters": 200,
+          "mean": -12.5,
+          "approximate95CI": [
+            -49.370046809826455,
+            24.370046809826455
+          ]
+        },
+        "monteCarlo": {
+          "clusters": 200,
+          "mean": -3,
+          "approximate95CI": [
+            -57.50054748699236,
+            51.50054748699236
+          ]
+        },
+        "pressure": {
+          "clusters": 200,
+          "mean": -0.2175,
+          "approximate95CI": [
+            -97.63950914826184,
+            97.20450914826183
+          ]
+        },
+        "rock": {
+          "clusters": 200,
+          "mean": 4.807499999999999,
+          "approximate95CI": [
+            -2.342649249139815,
+            11.957649249139813
+          ]
+        }
+      },
+      "retains_v5_ev_guard_on_river": true,
+      "all_fixed_lower95ci_positive": false,
+      "all_match_win_counts_better": false,
+      "max_decision_ms": 1436.8688000000548
+    },
+    "raw": {
+      "paired_hands_per_version": 1600,
+      "matches_per_version": 40,
+      "seed": "v6-river-development-20261108-01",
+      "wins": {
+        "v5": 24,
+        "v6": 23
+      },
+      "by_opponent_matches": {
+        "v5": {
+          "v5": {
+            "wins": 4,
+            "losses": 6,
+            "censored": 0
+          },
+          "v6": {
+            "wins": 6,
+            "losses": 4,
+            "censored": 0
+          }
+        },
+        "monteCarlo": {
+          "v5": {
+            "wins": 6,
+            "losses": 4,
+            "censored": 0
+          },
+          "v6": {
+            "wins": 5,
+            "losses": 5,
+            "censored": 0
+          }
+        },
+        "pressure": {
+          "v5": {
+            "wins": 5,
+            "losses": 5,
+            "censored": 0
+          },
+          "v6": {
+            "wins": 6,
+            "losses": 4,
+            "censored": 0
+          }
+        },
+        "rock": {
+          "v5": {
+            "wins": 9,
+            "losses": 1,
+            "censored": 0
+          },
+          "v6": {
+            "wins": 6,
+            "losses": 4,
+            "censored": 0
+          }
+        }
+      },
+      "fixed_improvements_bb100": {
+        "v5": {
+          "clusters": 200,
+          "mean": -9,
+          "approximate95CI": [
+            -46.61523202642794,
+            28.61523202642794
+          ]
+        },
+        "monteCarlo": {
+          "clusters": 200,
+          "mean": -51,
+          "approximate95CI": [
+            -119.40964544528606,
+            17.40964544528606
+          ]
+        },
+        "pressure": {
+          "clusters": 200,
+          "mean": -12.2675,
+          "approximate95CI": [
+            -111.14126955252208,
+            86.60626955252208
+          ]
+        },
+        "rock": {
+          "clusters": 200,
+          "mean": 3.4974999999999996,
+          "approximate95CI": [
+            -5.208689519514173,
+            12.203689519514171
+          ]
+        }
+      },
+      "retains_v5_ev_guard_on_river": false,
+      "all_fixed_lower95ci_positive": false,
+      "all_match_win_counts_better": false,
+      "max_decision_ms": 1470.4511000000057
+    }
+  },
+  "preservation": {
+    "archive_hashes_match": true,
+    "playing_v5_source_unchanged": true,
+    "pid": 20704,
+    "connected": true,
+    "model": "range-ev-v5",
+    "started_at": "2026-11-08T08:13:24.639Z"
+  },
+  "source_sha256": {
+    "river_solver.py": "14fb166b58da303fc55f32c0d67aac714e54c5db4672fba00a2995e9899c64f4",
+    "room_game.py": "d36f3387e779ab6281ae71eaffcc7b663ddab57792cb599b309abba5215f432e",
+    "tools/label-rivers.py": "ffa18b37b98373eebd7de820c33b5294ed8f026b323995d9f8ec54c533f5aac9",
+    "train_sessions.py": "bcc08a773bb1ee42b9eb25c480ff4b05a6690a70e6c669cd7a585527d02b0bdb",
+    "tools/serve-v6.py": "9553ba106776a4cbdf74072baff1e053b928b770a75243e35b1bae3d138cdbc9",
+    "v6-player.mjs": "5637119df06a1ee8a09a0f4a749a1001caefe0950a336d54ebfd084da874c98a",
+    "tools/bench-v6.mjs": "6f57c9121a5ceef8ce586e95dad6cdeaf22c11f2c92452eb3bbbb097a6fe0ec9"
+  },
+  "range_book_sha256": "51d287f8f76a70a72b15b5930a124ffc126a076f9cc384a83e213c4f76c1cc95",
+  "dataset_sha256": "de223bf6ad638a2a014647a24a694380d7b5bfe244d3218d4796f4602d4d65a5",
+  "independent_release_test": false,
+  "private_lab_trial_ready": false,
+  "live_deployment_performed": false,
+  "full_nlhe_gto_certified": false,
+  "safe_continual_resolving": false,
+  "limitations": [
+    "Entry ranges use a regularized 100BB preflop reference and heuristic postflop likelihoods.",
+    "Best-response bounds apply only to this finite river game and these entry ranges.",
+    "Isolated subgame solutions need not preserve full-game equilibrium.",
+    "Validation uses whole matches; counterfactual hands from one root stay in the same split."
+  ]
+}

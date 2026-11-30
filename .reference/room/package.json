@@ -1,0 +1,25 @@
+{
+  "name": "pokerroom",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "description": "A local heads-up poker arena for autonomous bots",
+  "engines": {
+    "node": ">=22.22.2"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "start:lan": "node --env-file-if-exists=.env src/server.js --lan",
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "bot": "node bots/runner.js",
+    "test": "node --env-file-if-exists=.env --test",
+    "compare": "node tools/compare-bots.js",
+    "db:import-sqlite": "node --env-file-if-exists=.env tools/migrate-sqlite.js",
+    "admin:grant": "node --env-file-if-exists=.env tools/admin.js grant",
+    "admin:revoke": "node --env-file-if-exists=.env tools/admin.js revoke"
+  },
+  "dependencies": {
+    "pg": "^8.23.1",
+    "ws": "^8.18.3"
+  }
+}

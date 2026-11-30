@@ -1,0 +1,674 @@
+{
+  "schema": "hu-elimination-benchmark-v5",
+  "policy": "full-game-v4",
+  "matches": 60,
+  "seed": "v5-elimination-baseline-20261113",
+  "maxHands": 1000,
+  "method": "Paired matches with seat reversal; stacks carry between hands; deterministic per-hand duplicate decks. Unfinished matches are censored, never counted as wins.",
+  "results": {
+    "monteCarlo": {
+      "wins": 11,
+      "losses": 9,
+      "censored": 0,
+      "totalHands": 870,
+      "modes": {
+        "full-blueprint-teacher": 2556,
+        "blueprint-student-v4": 328,
+        "shortstack-cfr-v4": 22,
+        "monte-carlo-fallback": 2
+      },
+      "depths": {
+        "80+": 1115,
+        "50-80": 1165,
+        "25-50": 531,
+        "10-25": 81,
+        "0-10": 16
+      },
+      "outcomes": [
+        {
+          "pair": 0,
+          "ownSeat": 0,
+          "hands": 22,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 0,
+          "ownSeat": 1,
+          "hands": 28,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 1,
+          "ownSeat": 0,
+          "hands": 38,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 1,
+          "ownSeat": 1,
+          "hands": 20,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 2,
+          "ownSeat": 0,
+          "hands": 51,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 2,
+          "ownSeat": 1,
+          "hands": 34,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 3,
+          "ownSeat": 0,
+          "hands": 88,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 3,
+          "ownSeat": 1,
+          "hands": 6,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 4,
+          "ownSeat": 0,
+          "hands": 19,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 4,
+          "ownSeat": 1,
+          "hands": 76,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 5,
+          "ownSeat": 0,
+          "hands": 27,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 5,
+          "ownSeat": 1,
+          "hands": 22,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 6,
+          "ownSeat": 0,
+          "hands": 44,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 6,
+          "ownSeat": 1,
+          "hands": 43,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 7,
+          "ownSeat": 0,
+          "hands": 4,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 7,
+          "ownSeat": 1,
+          "hands": 18,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 8,
+          "ownSeat": 0,
+          "hands": 176,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 8,
+          "ownSeat": 1,
+          "hands": 14,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 9,
+          "ownSeat": 0,
+          "hands": 15,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 9,
+          "ownSeat": 1,
+          "hands": 125,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        }
+      ]
+    },
+    "pressure": {
+      "wins": 6,
+      "losses": 14,
+      "censored": 0,
+      "totalHands": 591,
+      "modes": {
+        "full-blueprint-teacher": 1481,
+        "blueprint-student-v4": 220,
+        "monte-carlo-fallback": 1,
+        "shortstack-cfr-v4": 42
+      },
+      "depths": {
+        "80+": 611,
+        "50-80": 540,
+        "25-50": 438,
+        "0-10": 26,
+        "10-25": 129
+      },
+      "outcomes": [
+        {
+          "pair": 0,
+          "ownSeat": 0,
+          "hands": 18,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 0,
+          "ownSeat": 1,
+          "hands": 1,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 1,
+          "ownSeat": 0,
+          "hands": 1,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 1,
+          "ownSeat": 1,
+          "hands": 30,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 2,
+          "ownSeat": 0,
+          "hands": 11,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 2,
+          "ownSeat": 1,
+          "hands": 44,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 3,
+          "ownSeat": 0,
+          "hands": 9,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 3,
+          "ownSeat": 1,
+          "hands": 5,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 4,
+          "ownSeat": 0,
+          "hands": 143,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 4,
+          "ownSeat": 1,
+          "hands": 26,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 5,
+          "ownSeat": 0,
+          "hands": 11,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 5,
+          "ownSeat": 1,
+          "hands": 11,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 6,
+          "ownSeat": 0,
+          "hands": 51,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 6,
+          "ownSeat": 1,
+          "hands": 23,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 7,
+          "ownSeat": 0,
+          "hands": 33,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 7,
+          "ownSeat": 1,
+          "hands": 87,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 8,
+          "ownSeat": 0,
+          "hands": 26,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 8,
+          "ownSeat": 1,
+          "hands": 23,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 9,
+          "ownSeat": 0,
+          "hands": 26,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 9,
+          "ownSeat": 1,
+          "hands": 12,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        }
+      ]
+    },
+    "rock": {
+      "wins": 15,
+      "losses": 5,
+      "censored": 0,
+      "totalHands": 3664,
+      "modes": {
+        "full-blueprint-teacher": 4528,
+        "blueprint-student-v4": 357,
+        "shortstack-cfr-v4": 87,
+        "monte-carlo-fallback": 3
+      },
+      "depths": {
+        "80+": 2102,
+        "10-25": 148,
+        "50-80": 1720,
+        "25-50": 1000,
+        "0-10": 5
+      },
+      "outcomes": [
+        {
+          "pair": 0,
+          "ownSeat": 0,
+          "hands": 69,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 0,
+          "ownSeat": 1,
+          "hands": 59,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 1,
+          "ownSeat": 0,
+          "hands": 319,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 1,
+          "ownSeat": 1,
+          "hands": 529,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 2,
+          "ownSeat": 0,
+          "hands": 326,
+          "win": 0,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 2,
+          "ownSeat": 1,
+          "hands": 120,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 3,
+          "ownSeat": 0,
+          "hands": 120,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 3,
+          "ownSeat": 1,
+          "hands": 180,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 4,
+          "ownSeat": 0,
+          "hands": 98,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 4,
+          "ownSeat": 1,
+          "hands": 17,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 5,
+          "ownSeat": 0,
+          "hands": 57,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 5,
+          "ownSeat": 1,
+          "hands": 52,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 6,
+          "ownSeat": 0,
+          "hands": 313,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 6,
+          "ownSeat": 1,
+          "hands": 456,
+          "win": 0,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 7,
+          "ownSeat": 0,
+          "hands": 22,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 7,
+          "ownSeat": 1,
+          "hands": 66,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 8,
+          "ownSeat": 0,
+          "hands": 115,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 8,
+          "ownSeat": 1,
+          "hands": 276,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        },
+        {
+          "pair": 9,
+          "ownSeat": 0,
+          "hands": 143,
+          "win": 1,
+          "finalStacks": [
+            20000,
+            0
+          ]
+        },
+        {
+          "pair": 9,
+          "ownSeat": 1,
+          "hands": 327,
+          "win": 1,
+          "finalStacks": [
+            0,
+            20000
+          ]
+        }
+      ]
+    }
+  },
+  "elapsedSeconds": 3.1029966
+}

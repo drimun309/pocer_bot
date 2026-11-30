@@ -1,0 +1,9 @@
+{
+  "schema": "v6-actual-checks",
+  "checkpoint": "models/deepcfr-v6/hunl-balanced-all/policy.pt",
+  "python_tests": 10,
+  "python_passed": true,
+  "node_tests": 4,
+  "node_passed": true,
+  "all_passed": true
+}

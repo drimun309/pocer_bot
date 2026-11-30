@@ -1,0 +1,39 @@
+{
+  "schema": "v4-vs-v3-paired-change",
+  "hands_per_candidate": 1200,
+  "seed": "v4-frozen-comparison-20261111",
+  "opponents": {
+    "monteCarlo": {
+      "v3_bb_per_100": -109.87499999999999,
+      "v4_bb_per_100": -6.125,
+      "paired_improvement_bb_per_100": 103.75000000000001,
+      "approximate95CI": [
+        -5.618801130871049,
+        213.11880113087108
+      ]
+    },
+    "pressure": {
+      "v3_bb_per_100": -312.19750000000005,
+      "v4_bb_per_100": 24.26250000000003,
+      "paired_improvement_bb_per_100": 336.4600000000001,
+      "approximate95CI": [
+        111.68609076874,
+        561.2339092312602
+      ]
+    },
+    "rock": {
+      "v3_bb_per_100": -85.35499999999999,
+      "v4_bb_per_100": -0.5675000000000012,
+      "paired_improvement_bb_per_100": 84.78750000000001,
+      "approximate95CI": [
+        10.47578258427123,
+        159.0992174157288
+      ]
+    }
+  },
+  "balanced_mixture_improvement_bb_per_100": 174.99916666666672,
+  "approximate95CI": [
+    87.73466580249573,
+    262.2636675308377
+  ]
+}

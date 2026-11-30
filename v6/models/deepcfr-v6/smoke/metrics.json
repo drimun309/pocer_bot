@@ -1,0 +1,31 @@
+{
+  "schema": "deep-cfr-v6-average-policy",
+  "game": "hunl",
+  "args": {
+    "game": "hunl",
+    "iterations": 2,
+    "traversals": 4,
+    "advantage_steps": 10,
+    "policy_steps": 20,
+    "capacity": 512,
+    "width": 32,
+    "depths": [
+      20,
+      40
+    ],
+    "seed": 20261108,
+    "name": "smoke",
+    "resume": null
+  },
+  "iteration": 2,
+  "policy_loss": 0.029544511809945107,
+  "elapsed_seconds": 5.248496999998679,
+  "checkpoint_sha256": "592bed0436fefab599fcb42d4cd0f0dde240749c04c9a091c2201cfbd05ae4ab",
+  "average_strategy_rows": 512,
+  "advantage_rows": [
+    512,
+    512
+  ],
+  "full_nlhe_gto_certified": false,
+  "evaluation": "Poker strength must be measured on independent engine matches before any deployment."
+}

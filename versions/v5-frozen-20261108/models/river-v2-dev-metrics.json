@@ -1,0 +1,132 @@
+{
+  "schema": "river-soft-policy-v2",
+  "seed": 20261107,
+  "torch_version": "2.15.0+cpu",
+  "device": "cpu",
+  "epochs": 10,
+  "epoch_limit": 30,
+  "best_epoch": 2,
+  "data_directory": "C:\\Users\\drimu\\OneDrive\\Desktop\\poker_bot\\data\\gto",
+  "samples_per_epoch": 12000,
+  "split_rows": {
+    "train": 51344,
+    "validation": 12118,
+    "test": 11558
+  },
+  "dataset_sha256": "2e78b32a4d3f80070940e7048bf5881184899a5f7e0389a3f48f927682f94b7e",
+  "checkpoint_sha256": "2365f91ac7e3efae3df7752ffaa1b5dbcff4a42b47b6b2d9b9dc1cc4bbb7a9fd",
+  "metrics": {
+    "train": {
+      "kl": 0.4673887773960067,
+      "tv": 0.32627551624111994,
+      "uniform_kl": 1.185650890914501,
+      "uniform_tv": 0.6747953396462546
+    },
+    "validation": {
+      "kl": 0.6082340107906902,
+      "tv": 0.3827323525060048,
+      "uniform_kl": 1.1950479311517523,
+      "uniform_tv": 0.6776074970920554
+    },
+    "test": {
+      "kl": 0.5883507388033514,
+      "tv": 0.36980923482160194,
+      "uniform_kl": 1.1386808658097551,
+      "uniform_tv": 0.6550566784321493
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "validation": {
+        "kl": 0.6757062177361923,
+        "tv": 0.4541142960198875,
+        "uniform_kl": 1.1950479311517523,
+        "uniform_tv": 0.6776074970920554
+      }
+    },
+    {
+      "epoch": 2,
+      "validation": {
+        "kl": 0.6082340107906902,
+        "tv": 0.3827323525060048,
+        "uniform_kl": 1.1950479311517523,
+        "uniform_tv": 0.6776074970920554
+      }
+    },
+    {
+      "epoch": 3,
+      "validation": {
+        "kl": 0.6209761349618923,
+        "tv": 0.35741520250695596,
+        "uniform_kl": 1.1950479311517523,
+        "uniform_tv": 0.6776074970920554
+      }
+    },
+    {
+      "epoch": 4,
+      "validation": {
+        "kl": 0.6571693060370761,
+        "tv": 0.33890468774582083,
+        "uniform_kl": 1.1950479311517523,
+        "uniform_tv": 0.6776074970920554
+      }
+    },
+    {
+      "epoch": 5,
+      "validation": {
+        "kl": 0.6717863761653585,
+        "tv": 0.32868311644754133,
+        "uniform_kl": 1.1950479311517523,
+        "uniform_tv": 0.6776074970920554
+      }
+    },
+    {
+      "epoch": 6,
+      "validation": {
+        "kl": 0.6974173440136552,
+        "tv": 0.3320995405747893,
+        "uniform_kl": 1.1950479311517523,
+        "uniform_tv": 0.6776074970920554
+      }
+    },
+    {
+      "epoch": 7,
+      "validation": {
+        "kl": 0.7307890094504965,
+        "tv": 0.3314262650409845,
+        "uniform_kl": 1.1950479311517523,
+        "uniform_tv": 0.6776074970920554
+      }
+    },
+    {
+      "epoch": 8,
+      "validation": {
+        "kl": 0.7198012814816311,
+        "tv": 0.3358795536769646,
+        "uniform_kl": 1.1950479311517523,
+        "uniform_tv": 0.6776074970920554
+      }
+    },
+    {
+      "epoch": 9,
+      "validation": {
+        "kl": 0.7161845435530516,
+        "tv": 0.3357798766176115,
+        "uniform_kl": 1.1950479311517523,
+        "uniform_tv": 0.6776074970920554
+      }
+    },
+    {
+      "epoch": 10,
+      "validation": {
+        "kl": 0.732837003157196,
+        "tv": 0.3256017523802852,
+        "uniform_kl": 1.1950479311517523,
+        "uniform_tv": 0.6776074970920554
+      }
+    }
+  ],
+  "live_play_ready": false,
+  "meaning": "Reach-weighted imitation KL/TV on board-disjoint splits; not exploitability or poker win rate."
+}

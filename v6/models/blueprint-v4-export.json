@@ -1,0 +1,20 @@
+{
+  "schema": "full-game-blueprint-student-v4",
+  "policy_sha256": "3974ead9380f83af9721d2d9101e6734d18c4f92babbf350e7f3d79990e57165",
+  "gates_sha256": "5931991044f118825f6508fc093097a6f30d0c31d8acc528745533607daa561a",
+  "checkpoint_sha256": "e1c633cc3cba5c61c1d3d7bd244f51d99b55038118f941a4bdd70bb96cf31042",
+  "teacher_source_sha256": "dd902f61962ab68902e6d72f3d9936e3361709a242c896480d4a73f4c2e8326c",
+  "neural_infosets": 394455,
+  "teacher_fallback_infosets": 2070885,
+  "total_infosets": 2465340,
+  "guard": {
+    "kind": "teacher-guarded-neural-distillation",
+    "checkpoint_sha256": "e1c633cc3cba5c61c1d3d7bd244f51d99b55038118f941a4bdd70bb96cf31042",
+    "max_kl": 0.01,
+    "max_tv": 0.025,
+    "max_allin_probability_change": 0.005
+  },
+  "gto_certified": false,
+  "live_play_ready": false,
+  "shortstack_sha256": "d43a2c3f9254aa11811d28a3d8870db39aa922a3bcf980ebbadb384432edc5b8"
+}

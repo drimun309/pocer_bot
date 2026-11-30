@@ -1,0 +1,13 @@
+{
+  "name": "poker-bot-gto-live",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env live-bot.mjs",
+    "test:live": "node --test tests/live-policy.test.mjs",
+    "ranges": "node heads-up-ranges.mjs",
+    "test:ranges": "node --test tests/heads-up-ranges.test.mjs",
+    "test:v5": "node --test tests/range-ev.test.mjs tests/v4-transport.test.mjs"
+  },
+  "dependencies": { "ws": "8.22.1" }
+}

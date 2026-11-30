@@ -1,0 +1,338 @@
+[
+  {
+    "epoch": 1,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.205562710762024,
+        "teacher_kl": 0.5212106108665466,
+        "top_action_agreement": 0.5427364110946655
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.205562710762024,
+          "teacher_kl": 0.5212106108665466,
+          "top_action_agreement": 0.5427364110946655
+        }
+      }
+    },
+    "best_epoch": 1,
+    "elapsed_seconds": 0.1848783999994339
+  },
+  {
+    "epoch": 2,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.1913890838623047,
+        "teacher_kl": 0.5070369839668274,
+        "top_action_agreement": 0.5506987571716309
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.1913890838623047,
+          "teacher_kl": 0.5070369839668274,
+          "top_action_agreement": 0.5506987571716309
+        }
+      }
+    },
+    "best_epoch": 2,
+    "elapsed_seconds": 0.3420474999984435
+  },
+  {
+    "epoch": 3,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.181769847869873,
+        "teacher_kl": 0.4974178671836853,
+        "top_action_agreement": 0.5703607201576233
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.181769847869873,
+          "teacher_kl": 0.4974178671836853,
+          "top_action_agreement": 0.5703607201576233
+        }
+      }
+    },
+    "best_epoch": 3,
+    "elapsed_seconds": 0.5091882000015175
+  },
+  {
+    "epoch": 4,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.1693295240402222,
+        "teacher_kl": 0.4849773645401001,
+        "top_action_agreement": 0.5817354321479797
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.1693295240402222,
+          "teacher_kl": 0.4849773645401001,
+          "top_action_agreement": 0.5817354321479797
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 0.6850855999982741
+  },
+  {
+    "epoch": 5,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.1855720281600952,
+        "teacher_kl": 0.5012198090553284,
+        "top_action_agreement": 0.58449786901474
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.1855720281600952,
+          "teacher_kl": 0.5012198090553284,
+          "top_action_agreement": 0.58449786901474
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 0.8502136999995855
+  },
+  {
+    "epoch": 6,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.1857047080993652,
+        "teacher_kl": 0.5013524889945984,
+        "top_action_agreement": 0.5799480080604553
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.1857047080993652,
+          "teacher_kl": 0.5013524889945984,
+          "top_action_agreement": 0.5799480080604553
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 1.0288017999992007
+  },
+  {
+    "epoch": 7,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.1826651096343994,
+        "teacher_kl": 0.4983130693435669,
+        "top_action_agreement": 0.5872603058815002
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.1826651096343994,
+          "teacher_kl": 0.4983130693435669,
+          "top_action_agreement": 0.5872603058815002
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 1.2012924000009662
+  },
+  {
+    "epoch": 8,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.1870871782302856,
+        "teacher_kl": 0.5027350187301636,
+        "top_action_agreement": 0.5835229158401489
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.1870871782302856,
+          "teacher_kl": 0.5027350187301636,
+          "top_action_agreement": 0.5835229158401489
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 1.3759454999999434
+  },
+  {
+    "epoch": 9,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.1982449293136597,
+        "teacher_kl": 0.5138928294181824,
+        "top_action_agreement": 0.5770230889320374
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.1982449293136597,
+          "teacher_kl": 0.5138928294181824,
+          "top_action_agreement": 0.5770230889320374
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 1.5621228000018164
+  },
+  {
+    "epoch": 10,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.1907925605773926,
+        "teacher_kl": 0.5064403414726257,
+        "top_action_agreement": 0.5890477895736694
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.1907925605773926,
+          "teacher_kl": 0.5064403414726257,
+          "top_action_agreement": 0.5890477895736694
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 1.7360163000012108
+  },
+  {
+    "epoch": 11,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.2091546058654785,
+        "teacher_kl": 0.5248023867607117,
+        "top_action_agreement": 0.5708482265472412
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.2091546058654785,
+          "teacher_kl": 0.5248023867607117,
+          "top_action_agreement": 0.5708482265472412
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 1.8892330000016955
+  },
+  {
+    "epoch": 12,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.2229828834533691,
+        "teacher_kl": 0.5386307835578918,
+        "top_action_agreement": 0.5841729044914246
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.2229828834533691,
+          "teacher_kl": 0.5386307835578918,
+          "top_action_agreement": 0.5841729044914246
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 2.0353021000009903
+  },
+  {
+    "epoch": 13,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.2119925022125244,
+        "teacher_kl": 0.5276402831077576,
+        "top_action_agreement": 0.5745856165885925
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.2119925022125244,
+          "teacher_kl": 0.5276402831077576,
+          "top_action_agreement": 0.5745856165885925
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 2.2003732999983185
+  },
+  {
+    "epoch": 14,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.2352138757705688,
+        "teacher_kl": 0.5508617162704468,
+        "top_action_agreement": 0.5820604562759399
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.2352138757705688,
+          "teacher_kl": 0.5508617162704468,
+          "top_action_agreement": 0.5820604562759399
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 2.398934400000144
+  },
+  {
+    "epoch": 15,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.2218798398971558,
+        "teacher_kl": 0.5375276207923889,
+        "top_action_agreement": 0.5783230662345886
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.2218798398971558,
+          "teacher_kl": 0.5375276207923889,
+          "top_action_agreement": 0.5783230662345886
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 2.5966450000014447
+  },
+  {
+    "epoch": 16,
+    "validation": {
+      "overall": {
+        "rows": 6154,
+        "cross_entropy": 1.2348250150680542,
+        "teacher_kl": 0.5504727363586426,
+        "top_action_agreement": 0.5724731683731079
+      },
+      "by_street": {
+        "river": {
+          "rows": 6154,
+          "cross_entropy": 1.2348250150680542,
+          "teacher_kl": 0.5504727363586426,
+          "top_action_agreement": 0.5724731683731079
+        }
+      }
+    },
+    "best_epoch": 4,
+    "elapsed_seconds": 2.784459800001059
+  }
+]

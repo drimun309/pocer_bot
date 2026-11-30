@@ -1,0 +1,25 @@
+{
+  "schema": "gto-river-seed-v1",
+  "room_commit": "1189a3f58af5efa97df68463ad0839231cc88a08",
+  "scope": "Conditional heads-up river benchmarks. Uniform ranges are explicit test assumptions, not solved preflop ranges. Not ready for live play.",
+  "big_blind": 100,
+  "pot": 600,
+  "effective_stack": 9700,
+  "ranges": {"ip": "uniform", "oop": "uniform"},
+  "bet_sizes_pct": [50, 100],
+  "raise_sizes_pct": [100],
+  "all_in": true,
+  "all_in_threshold": 0.67,
+  "accuracy_pct_pot": 0.1,
+  "max_iterations": 10000,
+  "threads": 6,
+  "timeout_seconds": 180,
+  "scenarios": [
+    {"id": "river-dry", "board": ["As", "7d", "2c", "Jh", "9s"], "split": "train"},
+    {"id": "river-paired", "board": ["Kh", "Kd", "8c", "4s", "2h"], "split": "train"},
+    {"id": "river-flush", "board": ["Qs", "9s", "4s", "6d", "2c"], "split": "train"},
+    {"id": "river-straight", "board": ["9h", "8d", "7s", "6c", "2d"], "split": "train"},
+    {"id": "river-validation", "board": ["Ac", "Jc", "5d", "Ts", "3c"], "split": "validation"},
+    {"id": "river-test", "board": ["Kc", "Qd", "8h", "5s", "3d"], "split": "test"}
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schema": "deep-cfr-v6-average-policy",
+  "game": "hunl",
+  "args": {
+    "game": "hunl",
+    "iterations": 100,
+    "traversals": 32,
+    "advantage_steps": 200,
+    "policy_steps": 5000,
+    "capacity": 50000,
+    "width": 64,
+    "depths": [
+      10,
+      20,
+      40,
+      60,
+      100
+    ],
+    "seed": 20261108,
+    "name": "hunl-balanced-all",
+    "resume": null,
+    "history_limit": 64,
+    "balanced_replay": true
+  },
+  "iteration": 100,
+  "training_method": "supervised-river-cfr-plus",
+  "session_training_args": {
+    "dataset": "data/sessions/river-cfr-01/dataset.npz",
+    "init": "models/deepcfr-v6/hunl-session-v5/policy.pt",
+    "name": "hunl-river-cfr-01",
+    "epochs": 120,
+    "patience": 12,
+    "batch": 256,
+    "seed": 20261108
+  },
+  "feature_schema": "public-river-ranges-v1",
+  "policy_streets": [
+    "river"
+  ],
+  "checkpoint_sha256": "cd856c46d0da0414c9c9ed17f36295b99f37b89bd44be9bebdde877ee8da578f",
+  "initial_checkpoint": "C:\\Users\\drimu\\OneDrive\\Desktop\\poker_bot\\v6\\models\\deepcfr-v6\\hunl-session-v5\\policy.pt",
+  "initial_checkpoint_sha256": "d473f2c81e7ab89efee6b60791c8ff837548da7e08525a50982ae41bc26a8a6e",
+  "dataset_manifest": "C:\\Users\\drimu\\OneDrive\\Desktop\\poker_bot\\v6\\data\\sessions\\river-cfr-01\\manifest.json",
+  "session_dataset_sha256": "de223bf6ad638a2a014647a24a694380d7b5bfe244d3218d4796f4602d4d65a5",
+  "initial_validation": {
+    "overall": {
+      "rows": 6154,
+      "cross_entropy": 1.939765453338623,
+      "teacher_kl": 1.255413293838501,
+      "top_action_agreement": 0.5077998042106628
+    },
+    "by_street": {
+      "river": {
+        "rows": 6154,
+        "cross_entropy": 1.939765453338623,
+        "teacher_kl": 1.255413293838501,
+        "top_action_agreement": 0.5077998042106628
+      }
+    }
+  },
+  "final_validation": {
+    "overall": {
+      "rows": 6154,
+      "cross_entropy": 1.1693295240402222,
+      "teacher_kl": 0.4849773645401001,
+      "top_action_agreement": 0.5817354321479797
+    },
+    "by_street": {
+      "river": {
+        "rows": 6154,
+        "cross_entropy": 1.1693295240402222,
+        "teacher_kl": 0.4849773645401001,
+        "top_action_agreement": 0.5817354321479797
+      }
+    }
+  },
+  "final_training": {
+    "overall": {
+      "rows": 18481,
+      "cross_entropy": 0.49837660789489746,
+      "teacher_kl": 0.08428742736577988,
+      "top_action_agreement": 0.9087711572647095
+    },
+    "by_street": {
+      "river": {
+        "rows": 18481,
+        "cross_entropy": 0.49837660789489746,
+        "teacher_kl": 0.08428742736577988,
+        "top_action_agreement": 0.9087711572647095
+      }
+    }
+  },
+  "best_epoch": 4,
+  "epochs_run": 16,
+  "elapsed_seconds": 2.835506200000964,
+  "full_nlhe_gto_certified": false,
+  "live_deployment_performed": false,
+  "evaluation": "Validation measures imitation of dataset targets only. Poker strength needs new independent paired engine matches."
+}

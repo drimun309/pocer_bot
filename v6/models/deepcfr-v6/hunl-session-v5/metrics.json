@@ -1,0 +1,149 @@
+{
+  "schema": "deep-cfr-v6-average-policy",
+  "game": "hunl",
+  "args": {
+    "game": "hunl",
+    "iterations": 100,
+    "traversals": 32,
+    "advantage_steps": 200,
+    "policy_steps": 5000,
+    "capacity": 50000,
+    "width": 64,
+    "depths": [
+      10,
+      20,
+      40,
+      60,
+      100
+    ],
+    "seed": 20261108,
+    "name": "hunl-balanced-all",
+    "resume": null,
+    "history_limit": 64,
+    "balanced_replay": true
+  },
+  "iteration": 100,
+  "training_method": "supervised-v5-session-finetune",
+  "session_training_args": {
+    "dataset": "data/sessions/v5-20261107-08-snapshot-01/dataset.npz",
+    "init": "models/deepcfr-v6/hunl-balanced-all/policy.pt",
+    "name": "hunl-session-v5",
+    "epochs": 80,
+    "patience": 8,
+    "batch": 256,
+    "seed": 20261108
+  },
+  "checkpoint_sha256": "d473f2c81e7ab89efee6b60791c8ff837548da7e08525a50982ae41bc26a8a6e",
+  "initial_checkpoint": "C:\\Users\\drimu\\OneDrive\\Desktop\\poker_bot\\v6\\models\\deepcfr-v6\\hunl-balanced-all\\policy.pt",
+  "initial_checkpoint_sha256": "e69be1014057dbca6c9287f71f208f25a49398b1a10af473aa1f0132e1267c8e",
+  "dataset_manifest": "C:\\Users\\drimu\\OneDrive\\Desktop\\poker_bot\\v6\\data\\sessions\\v5-20261107-08-snapshot-01\\manifest.json",
+  "session_dataset_sha256": "84603787250ada253f866b68c53a04184cdea3508a5d2c9ee009d0bfeaee2f2c",
+  "initial_validation": {
+    "overall": {
+      "rows": 14733,
+      "cross_entropy": 2.179076671600342,
+      "teacher_kl": 1.9037455320358276,
+      "top_action_agreement": 0.20824000239372253
+    },
+    "by_street": {
+      "preflop": {
+        "rows": 5410,
+        "cross_entropy": 2.3002192974090576,
+        "teacher_kl": 1.98659348487854,
+        "top_action_agreement": 0.16451016068458557
+      },
+      "flop": {
+        "rows": 4334,
+        "cross_entropy": 2.007005453109741,
+        "teacher_kl": 1.772567629814148,
+        "top_action_agreement": 0.2457314282655716
+      },
+      "turn": {
+        "rows": 2940,
+        "cross_entropy": 2.222360849380493,
+        "teacher_kl": 1.9508131742477417,
+        "top_action_agreement": 0.21258503198623657
+      },
+      "river": {
+        "rows": 2049,
+        "cross_entropy": 2.161076545715332,
+        "teacher_kl": 1.8949304819107056,
+        "top_action_agreement": 0.2381649613380432
+      }
+    }
+  },
+  "final_validation": {
+    "overall": {
+      "rows": 14733,
+      "cross_entropy": 0.7419140934944153,
+      "teacher_kl": 0.4665829837322235,
+      "top_action_agreement": 0.7537500858306885
+    },
+    "by_street": {
+      "preflop": {
+        "rows": 5410,
+        "cross_entropy": 0.528760552406311,
+        "teacher_kl": 0.21513454616069794,
+        "top_action_agreement": 0.8578557968139648
+      },
+      "flop": {
+        "rows": 4334,
+        "cross_entropy": 0.7991154789924622,
+        "teacher_kl": 0.5646777749061584,
+        "top_action_agreement": 0.7090447545051575
+      },
+      "turn": {
+        "rows": 2940,
+        "cross_entropy": 0.9391529560089111,
+        "teacher_kl": 0.6676050424575806,
+        "top_action_agreement": 0.6942176818847656
+      },
+      "river": {
+        "rows": 2049,
+        "cross_entropy": 0.9007077813148499,
+        "teacher_kl": 0.6345618963241577,
+        "top_action_agreement": 0.6588580012321472
+      }
+    }
+  },
+  "final_training": {
+    "overall": {
+      "rows": 22319,
+      "cross_entropy": 0.43418824672698975,
+      "teacher_kl": 0.21519479155540466,
+      "top_action_agreement": 0.8835969567298889
+    },
+    "by_street": {
+      "preflop": {
+        "rows": 10396,
+        "cross_entropy": 0.37799832224845886,
+        "teacher_kl": 0.09953974187374115,
+        "top_action_agreement": 0.9297806620597839
+      },
+      "flop": {
+        "rows": 6207,
+        "cross_entropy": 0.41705968976020813,
+        "teacher_kl": 0.26871317625045776,
+        "top_action_agreement": 0.8819075226783752
+      },
+      "turn": {
+        "rows": 3668,
+        "cross_entropy": 0.5300779938697815,
+        "teacher_kl": 0.3655036389827728,
+        "top_action_agreement": 0.8137949705123901
+      },
+      "river": {
+        "rows": 2048,
+        "cross_entropy": 0.5995907187461853,
+        "teacher_kl": 0.37087273597717285,
+        "top_action_agreement": 0.779296875
+      }
+    }
+  },
+  "best_epoch": 8,
+  "epochs_run": 16,
+  "elapsed_seconds": 3.004284099999495,
+  "full_nlhe_gto_certified": false,
+  "live_deployment_performed": false,
+  "evaluation": "Validation measures V5 imitation only. Poker strength needs new independent paired engine matches."
+}

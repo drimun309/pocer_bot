@@ -1,0 +1,26 @@
+{
+  "schema": "hu-preflop-ranges-v1",
+  "range_book_sha256": "51d287f8f76a70a72b15b5930a124ffc126a076f9cc384a83e213c4f76c1cc95",
+  "source_commit": "e4b8791dc1bbbfcf4c92fff79a83821ee0194fc3",
+  "teacher_sha256": "dd902f61962ab68902e6d72f3d9936e3361709a242c896480d4a73f4c2e8326c",
+  "downloaded_and_verified": true,
+  "preflop_nodes": 60,
+  "hand_classes": 169,
+  "actual_combos": 1326,
+  "matched_teacher_distributions": 10140,
+  "flop_frontiers": 29,
+  "shortstack_depths_bb": [
+    1,
+    1.5,
+    2,
+    3,
+    5,
+    8,
+    10,
+    12,
+    15,
+    20,
+    25
+  ],
+  "gto_certified": false
+}
