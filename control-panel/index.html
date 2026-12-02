@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Покерный бот</title>
+  <link rel="stylesheet" href="/panel.css">
+  <script type="module" src="/panel.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="page-header">
+      <div>
+        <h1>Покерный бот</h1>
+        <p id="identity">Панель управления</p>
+      </div>
+      <p class="connection" id="connection" role="status">Подключение к панели</p>
+    </header>
+
+    <div class="workspace">
+      <div class="table-column">
+        <section class="surface table-panel" aria-labelledby="table-title">
+          <div class="section-header">
+            <h2 id="table-title">Стол</h2>
+            <span class="hand-label" id="hand-label">Ожидание раздачи</span>
+          </div>
+          <div class="felt">
+            <div class="player">
+              <span class="player-name">Соперник</span>
+              <strong id="opponent-stack">—</strong>
+              <span class="contribution" id="opponent-contribution">Ставка —</span>
+            </div>
+            <div class="table-center">
+              <div class="pot"><span>Банк</span> <strong id="pot">—</strong></div>
+              <div class="cards board" id="board" aria-label="Общие карты"></div>
+            </div>
+            <div class="hero">
+              <div class="cards" id="hero-cards" aria-label="Ваши карты"></div>
+              <div class="player">
+                <span class="player-name">Вы · бот</span>
+                <strong id="hero-stack">—</strong>
+                <span class="contribution" id="hero-contribution">Ставка —</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="surface history-panel" aria-labelledby="history-title">
+          <div class="section-header">
+            <h2 id="history-title">История торгов</h2>
+          </div>
+          <p id="history-empty" class="muted empty-history">Действия появятся с началом раздачи.</p>
+          <table id="history" hidden>
+            <thead>
+              <tr><th scope="col">Улица</th><th scope="col">Игрок</th><th scope="col">Действие</th><th scope="col">Фишки</th></tr>
+            </thead>
+            <tbody id="history-rows"></tbody>
+          </table>
+        </section>
+      </div>
+
+      <aside class="surface controls" aria-labelledby="controls-title">
+        <section aria-labelledby="controls-title">
+          <h2 id="controls-title">Режим игры</h2>
+          <div class="mode-options" role="group" aria-label="Режим игры">
+            <button type="button" id="automatic" aria-pressed="false" disabled>Автоматический</button>
+            <button type="button" id="manual" aria-pressed="false" disabled>Ручной</button>
+          </div>
+          <p class="muted mode-description" id="mode-description">Ожидание подключения к панели.</p>
+        </section>
+
+        <section class="turn-controls" aria-labelledby="turn-title">
+          <div class="turn-heading">
+            <h2 id="turn-title">Ваш ход</h2>
+            <time id="clock" aria-label="Осталось времени">—</time>
+          </div>
+          <progress id="turn-progress" max="1" value="0" aria-label="Оставшееся время"></progress>
+          <p id="turn-status" class="muted turn-status" role="status">Ожидание запроса от рума.</p>
+
+          <div class="passive-actions">
+            <button type="button" data-action="fold" disabled>Фолд</button>
+            <button type="button" data-action="check" disabled>Чек</button>
+            <button type="button" data-action="call" disabled>Колл</button>
+          </div>
+
+          <form id="raise-form">
+            <label for="raise-amount">Рейз до, фишек</label>
+            <div class="raise-controls">
+              <input id="raise-amount" type="number" step="1" required aria-describedby="raise-limits" disabled>
+              <button type="submit" id="raise-button" disabled>Рейз</button>
+            </div>
+            <p id="raise-limits" class="muted raise-limits">Рейз недоступен.</p>
+          </form>
+          <p id="error" class="error" role="alert" hidden></p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

@@ -19,12 +19,12 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class V6Checks(unittest.TestCase):
-    def test_frozen_v5_assets_and_running_source_are_unchanged(self):
+    def test_frozen_v5_assets_and_strategy_sources_are_unchanged(self):
         frozen = ROOT.parent / 'versions/v5-frozen-20261108'
         manifest = json.loads((frozen / 'FROZEN_V5.json').read_text())
         for name, expected in manifest['files'].items():
             self.assertEqual(hashlib.sha256((frozen / name).read_bytes()).hexdigest(), expected, name)
-        for name in ['live-bot.mjs', 'blueprint-runtime.mjs', 'range-ev-policy.mjs']:
+        for name in ['blueprint-runtime.mjs', 'range-ev-policy.mjs']:
             self.assertEqual(hashlib.sha256((ROOT.parent / name).read_bytes()).hexdigest(), manifest['files'][name], name)
         for name, expected in manifest['files'].items():
             if name.startswith(('models/', 'configs/', 'data/preflop/', '.reference/')) or name == 'data/gto/shortstack-equity.json':

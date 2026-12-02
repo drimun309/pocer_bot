@@ -7,6 +7,8 @@ import WebSocket from 'ws';
 import { preflop, fallback, handFeatures, legalAction } from './live-policy.mjs';
 import { createBlueprintPlayer } from './blueprint-runtime.mjs';
 import { privateTrainingObservation } from './training-capture.mjs';
+import { controlSettings, startControlPanel } from '../control-panel/server.mjs';
+import { createTurnController } from '../control-panel/turns.mjs';
 import { validateTrial, assertTrialAssignment } from './trial-scope.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url));
@@ -34,6 +36,8 @@ if(selectedPolicy==='v6'){
   checkpoint=path.resolve(root,release.checkpoint);
   }
 }
+const control = controlSettings(process.env);
+let panel;
 const useV4=selectedPolicy!=='v3';
 const status={pid:process.pid,connected:false,model:selectedPolicy==='v6'?'deep-cfr-v6':selectedPolicy==='v5'?'range-ev-v5':useV4?'full-game-v4':'postflop-v3',modes:{},startedAt:new Date().toISOString()};
 if(trial)status.trial={botId:trial.bot_id,tableId:trial.table_id,seat:trial.seat,userAuthorized:true};
@@ -85,17 +89,21 @@ async function onRequest(message,connection) {
     if(connection.readyState===WebSocket.OPEN && Date.now()<message.expiresAt)connection.send(JSON.stringify(responses.get(message.requestId)));
     return;
   }
-  const started=Date.now();let result;
+  turns.request(message, connection);
+}
+async function decideAutomatically(message) {
   try {
-    result=v4Player?await v4Player.decide(message.state,message.matchId??message.tableId):
+    const result=v4Player?await v4Player.decide(message.state,message.matchId??message.tableId):
       message.state.street==='preflop'?preflop(message.state):await infer(message.state,message.expiresAt);
     if(!legalAction(result.action,message.state.legal))throw new Error('Inference action outside legal bounds');
-  }catch(error){result=fallback(message.state,error.message);}
-  if(connection!==socket || connection.readyState!==WebSocket.OPEN || Date.now()>=message.expiresAt) return record('expired_request_skipped');
+    return result;
+  }catch(error){return fallback(message.state,error.message);}
+}
+function sendAction(message, connection, result, started) {
   const reply={type:'action.submit',requestId:message.requestId,action:result.action};
-  responses.set(message.requestId,reply);if(responses.size>256)responses.delete(responses.keys().next().value);
   connection.send(JSON.stringify(reply));
-  if(process.env.BOT_RECORD_TRAINING!=='0'){
+  responses.set(message.requestId,reply);if(responses.size>256)responses.delete(responses.keys().next().value);
+  if(result.mode!=='manual' && process.env.BOT_RECORD_TRAINING!=='0'){
     const training=path.join(runtime,'training');fs.mkdirSync(training,{recursive:true});
     fs.appendFileSync(path.join(training,'decisions.jsonl'),JSON.stringify({at:new Date().toISOString(),
       model:status.model,policySha256:status.policySha256,rangeBookSha256:status.rangeBookSha256,evPolicySha256:status.evPolicySha256,
@@ -111,6 +119,15 @@ async function onRequest(message,connection) {
     extrapolatedContext:result.extrapolated_context,depthBb:result.depthBb,abstractNode:result.node,privateBucket:result.bucket,
     rangeReferenceDepthBb:result.rangeReferenceDepthBb,rangeDepthExact:result.rangeDepthExact,reason:result.reason,evGuard:result.evGuard});
 }
+const turns = createTurnController({
+  initialMode: control.mode,
+  canAct: connection => connection === socket && connection.readyState === WebSocket.OPEN,
+  legalAction,
+  decide: decideAutomatically,
+  send: sendAction,
+  changed: () => panel?.publish(),
+  reportError: error => record('request_error', { reason: error.message }),
+});
 function connect() {
   const connection=new WebSocket(url,{headers:{Authorization:`Bearer ${token}`},handshakeTimeout:10000});socket=connection;
   connection.on('open',()=>connection.send(JSON.stringify({type:'hello',protocol:'lab-v1'})));
@@ -120,20 +137,39 @@ function connect() {
       try{assertTrialAssignment(trial,{botId:message.botId??status.botId,tableId:message.tableId,seat:message.seat});}
       catch(error){record('trial_scope_rejected',{reason:error.message});shutdown(1);return;}
       Object.assign(status,{connected:true,botId:message.botId??status.botId,tableId:message.tableId,seat:message.seat});
+      panel?.publish();
       record(message.type,{botId:status.botId,tableId:status.tableId,seat:status.seat});
     }
-    if(message.type==='seat.released'){status.tableId=null;status.seat=null;record('seat.released');if(trial)shutdown();}
+    if(message.type==='seat.released'){
+      status.tableId=null;status.seat=null;turns.clear();record('seat.released');if(trial)shutdown();
+    }
     if(message.type==='action.request')onRequest(message,connection).catch(error=>record('request_error',{reason:error.message}));
+    if(message.type==='action.received'||message.type==='action.rejected')turns.acknowledge(message,connection);
     if(message.type==='action.received')record('action_received',{requestId:message.requestId});
     if(message.type==='action.rejected')record('action_rejected',{reason:message.reason});
   });
   connection.on('error',error=>record('connection_error',{reason:error.message}));
-  connection.on('close',code=>{status.connected=false;record('connection_closed',{code});if(!stopped)retry=setTimeout(connect,2000);});
+  connection.on('close',code=>{
+    if(connection!==socket)return;
+    status.connected=false;turns.clear();
+    record('connection_closed',{code});if(!stopped)retry=setTimeout(connect,2000);
+  });
 }
 function shutdown(code=0) {
   if(stopped)return;stopped=true;clearTimeout(retry);status.connected=false;record('stopped');
+  turns.clear();panel?.close();
   socket?.terminate();worker?.kill();v4Player?.close?.();process.exitCode=code;setTimeout(()=>process.exit(code),100).unref();
 }
 for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>shutdown());
-await ready;record('model_ready',{model:status.model,policySha256:status.policySha256,checkpointSha256:status.checkpointSha256,
+await ready;
+if (control.port) {
+  panel = await startControlPanel({
+    port: control.port,
+    turns,
+    getStatus: () => ({ connected: status.connected, tableId: status.tableId, seat: status.seat, model: status.model }),
+    onError: error => record('control_panel_error', { reason: error.message }),
+  });
+  record('control_panel_ready', { url: panel.origin });
+}
+record('model_ready',{model:status.model,policySha256:status.policySha256,checkpointSha256:status.checkpointSha256,
   rangeBookSha256:status.rangeBookSha256,evPolicySha256:status.evPolicySha256});connect();
